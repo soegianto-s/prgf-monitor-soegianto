@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-11-29 11:42 WIB",
-  "updated_at_unix": 1795927378,
+  "updated_at_wib": "2026-11-29 11:57 WIB",
+  "updated_at_unix": 1795928279,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.04 7.40 7.62 9/1245 4136711",
+      "load": "6.94 7.41 7.58 9/1243 4142144",
       "warn": [],
       "running": [
         {
           "job": "r2_10_Ca10O24P6Se",
           "queue": "r2",
           "pid": "4013370",
-          "elapsed_s": 20260,
-          "elapsed": "5j 37mnt",
+          "elapsed_s": 21160,
+          "elapsed": "5j 52mnt",
           "cpu": "672",
           "bfgs": 2,
-          "scf_total": 71,
-          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 74,
+          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
           "pct": 14,
           "stale": false,
-          "out_mtime": 1795927314
+          "out_mtime": 1795928225
         }
       ]
     },
@@ -29,16 +29,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "5.26 4.99 5.02",
+      "load": "4.56 4.37 4.49",
       "warn": [],
       "running": [
         {
           "job": "r1b_06_Ca3EuFNaO12P3_sp",
           "queue": "r1b",
           "pid": "14566",
-          "elapsed_s": 809838,
-          "elapsed": "9 hari 8j 57mnt",
-          "cpu": "212.3",
+          "elapsed_s": 810736,
+          "elapsed": "9 hari 9j 12mnt",
+          "cpu": "167.3",
           "bfgs": 5,
           "scf_total": 189,
           "last_iter": "iteration # 16 ecut= 80.00 Ry beta= 0.30",
@@ -52,22 +52,22 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "15.44 15.05 15.19 17/301 18851",
+      "load": "15.88 15.06 15.21 17/308 19208",
       "warn": [],
       "running": [
         {
           "job": "r1_01_BaCa6O17P4",
           "queue": "r1",
           "pid": "3993",
-          "elapsed_s": 41058,
-          "elapsed": "11j 24mnt",
-          "cpu": "1394",
+          "elapsed_s": 41957,
+          "elapsed": "11j 39mnt",
+          "cpu": "1395",
           "bfgs": 5,
-          "scf_total": 110,
-          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 112,
+          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
           "pct": 36,
           "stale": false,
-          "out_mtime": 1795927093
+          "out_mtime": 1795927849
         }
       ]
     },
@@ -85,22 +85,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.35 5.44 5.67 5/370 794975",
+      "load": "5.45 5.71 5.79 9/371 796990",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 72019,
-          "elapsed": "20j 0mnt",
+          "elapsed_s": 72884,
+          "elapsed": "20j 14mnt",
           "cpu": "178",
           "bfgs": 1,
-          "scf_total": 55,
-          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 56,
+          "last_iter": "iteration # 3 ecut= 80.00 Ry beta= 0.70",
           "pct": 7,
           "stale": false,
-          "out_mtime": 1795927486
+          "out_mtime": 1795928328
         }
       ]
     },
@@ -108,7 +108,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.33",
+      "load": "0.63",
       "warn": [],
       "running": [],
       "tasks": [
