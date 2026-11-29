@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-11-29 22:28 WIB",
-  "updated_at_unix": 1795966097,
+  "updated_at_wib": "2026-11-29 22:43 WIB",
+  "updated_at_unix": 1795966987,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "3.13 5.04 6.50 9/1246 178747",
+      "load": "7.13 7.16 7.12 10/1242 183964",
       "warn": [],
       "running": [
         {
           "job": "r2_10_Ca10O24P6Se",
           "queue": "r2",
           "pid": "4013370",
-          "elapsed_s": 58980,
-          "elapsed": "16j 23mnt",
+          "elapsed_s": 59870,
+          "elapsed": "16j 37mnt",
           "cpu": "666",
           "bfgs": 12,
-          "scf_total": 201,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 203,
+          "last_iter": "iteration # 3 ecut= 80.00 Ry beta= 0.70",
           "pct": 86,
           "stale": false,
-          "out_mtime": 1795966095
+          "out_mtime": 1795966941
         }
       ]
     },
@@ -29,22 +29,22 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "4.25 4.62 5.14",
+      "load": "4.03 4.21 4.57",
       "warn": [],
       "running": [
         {
           "job": "r1b_06_Ca3EuFNaO12P3_sp",
           "queue": "r1b",
           "pid": "14566",
-          "elapsed_s": 848562,
-          "elapsed": "9 hari 19j 42mnt",
-          "cpu": "106.9",
+          "elapsed_s": 849449,
+          "elapsed": "9 hari 19j 57mnt",
+          "cpu": "233.2",
           "bfgs": 6,
-          "scf_total": 202,
-          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.30",
+          "scf_total": 203,
+          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.30",
           "pct": 43,
           "stale": false,
-          "out_mtime": 1795962610
+          "out_mtime": 1795966938
         }
       ]
     },
@@ -52,22 +52,22 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "14.46 14.12 14.34 2/302 33191",
+      "load": "15.48 15.16 15.14 17/312 33475",
       "warn": [],
       "running": [
         {
           "job": "r1_01_BaCa6O17P4",
           "queue": "r1",
           "pid": "3993",
-          "elapsed_s": 79786,
-          "elapsed": "22j 9mnt",
-          "cpu": "1375",
+          "elapsed_s": 80673,
+          "elapsed": "22j 24mnt",
+          "cpu": "1376",
           "bfgs": 12,
-          "scf_total": 200,
-          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 202,
+          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
           "pct": 86,
           "stale": false,
-          "out_mtime": 1795965874
+          "out_mtime": 1795966677
         }
       ]
     },
@@ -75,16 +75,16 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "6.42 6.53 6.38 9/137 7462",
+      "load": "6.81 6.26 6.13 9/137 7738",
       "warn": [],
       "running": [
         {
           "job": "r3_09_resume",
           "queue": "r3",
           "pid": "11",
-          "elapsed_s": 23145,
-          "elapsed": "6j 25mnt",
-          "cpu": "633",
+          "elapsed_s": 24034,
+          "elapsed": "6j 40mnt",
+          "cpu": "630",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -98,15 +98,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.78 5.61 5.46 5/368 884997",
+      "load": "5.66 5.90 5.76 5/370 887065",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 110542,
-          "elapsed": "1 hari 6j 42mnt",
+          "elapsed_s": 111432,
+          "elapsed": "1 hari 6j 57mnt",
           "cpu": "179",
           "bfgs": 3,
           "scf_total": 86,
@@ -121,7 +121,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.17",
+      "load": "2.65",
       "warn": [],
       "running": [],
       "tasks": [
