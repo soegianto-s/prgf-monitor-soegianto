@@ -1,60 +1,73 @@
 {
-  "updated_at_wib": "2026-12-01 01:12 WIB",
-  "updated_at_unix": 1796062379,
+  "updated_at_wib": "2026-12-01 01:27 WIB",
+  "updated_at_unix": 1796063276,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "8.50 8.05 7.67 9/1244 762029",
+      "load": "8.41 7.77 7.59 9/1247 767459",
       "warn": [],
       "running": [
         {
           "job": "r2_12_Ca10O25P6",
           "queue": "r2",
           "pid": "682791",
-          "elapsed_s": 12937,
-          "elapsed": "3j 35mnt",
+          "elapsed_s": 13834,
+          "elapsed": "3j 50mnt",
           "cpu": "673",
           "bfgs": 0,
-          "scf_total": 49,
-          "last_iter": "iteration # 23 ecut= 80.00 Ry beta= 0.70",
-          "pct": 33,
+          "scf_total": 53,
+          "last_iter": "iteration # 27 ecut= 80.00 Ry beta= 0.70",
+          "pct": 35,
           "stale": false,
-          "out_mtime": 1796061960
+          "out_mtime": 1796063108
         }
       ]
     },
     {
       "id": "mac",
       "name": "Mac Mini M1",
-      "reachable": false,
-      "load": null,
-      "warn": [
-        "ssh gagal: Connection closed by UNKNOWN port 65535"
-      ],
-      "running": []
+      "reachable": true,
+      "load": "4.31 7.66 7.02",
+      "warn": [],
+      "running": [
+        {
+          "job": "r1b_06_Ca3EuFNaO12P3_sp",
+          "queue": "r1b",
+          "pid": "14566",
+          "elapsed_s": 945736,
+          "elapsed": "10 hari 22j 42mnt",
+          "cpu": "211.6",
+          "bfgs": 7,
+          "scf_total": 234,
+          "last_iter": "iteration # 14 ecut= 80.00 Ry beta= 0.30",
+          "pct": 50,
+          "stale": false,
+          "out_mtime": 1796061852
+        }
+      ]
     },
     {
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "16.46 15.84 14.98 17/297 8759",
+      "load": "16.26 15.63 15.48 17/312 9166",
       "warn": [],
       "running": [
         {
           "job": "r1_01_BaCa6O17P4",
           "queue": "r1",
           "pid": "481",
-          "elapsed_s": 19869,
-          "elapsed": "5j 31mnt",
+          "elapsed_s": 20753,
+          "elapsed": "5j 45mnt",
           "cpu": "1419",
           "bfgs": 19,
-          "scf_total": 311,
-          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 314,
+          "last_iter": "iteration # 5 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796062120
+          "out_mtime": 1796062963
         }
       ]
     },
@@ -62,15 +75,15 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "7.51 6.67 6.44 9/138 4600",
+      "load": "6.46 5.54 5.85 2/137 4914",
       "warn": [],
       "running": [
         {
           "job": "r3_09_resume",
           "queue": "r3",
           "pid": "11",
-          "elapsed_s": 119430,
-          "elapsed": "1 hari 9j 10mnt",
+          "elapsed_s": 120321,
+          "elapsed": "1 hari 9j 25mnt",
           "cpu": "603",
           "bfgs": null,
           "scf_total": 0,
@@ -85,15 +98,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.06 5.82 5.71 5/368 1109552",
+      "load": "6.22 5.90 5.83 6/368 1111641",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 206823,
-          "elapsed": "2 hari 9j 27mnt",
+          "elapsed_s": 207715,
+          "elapsed": "2 hari 9j 41mnt",
           "cpu": "180",
           "bfgs": 7,
           "scf_total": 154,
@@ -108,7 +121,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.16",
+      "load": "1.41",
       "warn": [],
       "running": [],
       "tasks": [
@@ -175,12 +188,14 @@
       "label": "Putaran 1b (r1b)",
       "total": 6,
       "done_count": 1,
-      "running_count": 0,
+      "running_count": 1,
       "pending_count": 4,
       "done": [
         "r1b_04_CCa20H2O53P12"
       ],
-      "running": [],
+      "running": [
+        "r1b_06_Ca3EuFNaO12P3_sp"
+      ],
       "pending": [
         "r1b_03_Ca15IO37P9",
         "r1b_08_Ca5O16P4Sr",
@@ -216,22 +231,21 @@
     "ref2": {
       "label": "Referensi batch 2",
       "total": 8,
-      "done_count": 6,
+      "done_count": 8,
       "running_count": 0,
-      "pending_count": 2,
+      "pending_count": 0,
       "done": [
         "ref2_Bi",
+        "ref2_Ce",
         "ref2_Eu",
         "ref2_I",
         "ref2_Na",
         "ref2_Si",
-        "ref2_Sr"
-      ],
-      "running": [],
-      "pending": [
-        "ref2_Ce",
+        "ref2_Sr",
         "ref2_Tb"
       ],
+      "running": [],
+      "pending": [],
       "skipped": []
     },
     "ref3": {
