@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-01 00:43 WIB",
-  "updated_at_unix": 1796060581,
+  "updated_at_wib": "2026-12-01 00:58 WIB",
+  "updated_at_unix": 1796061483,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.93 7.50 7.54 9/1241 750998",
+      "load": "7.51 7.37 7.47 9/1245 756477",
       "warn": [],
       "running": [
         {
           "job": "r2_12_Ca10O25P6",
           "queue": "r2",
           "pid": "682791",
-          "elapsed_s": 11140,
-          "elapsed": "3j 5mnt",
+          "elapsed_s": 12043,
+          "elapsed": "3j 20mnt",
           "cpu": "672",
           "bfgs": 0,
-          "scf_total": 42,
-          "last_iter": "iteration # 16 ecut= 80.00 Ry beta= 0.70",
-          "pct": 28,
+          "scf_total": 46,
+          "last_iter": "iteration # 20 ecut= 80.00 Ry beta= 0.70",
+          "pct": 31,
           "stale": false,
-          "out_mtime": 1796060426
+          "out_mtime": 1796061360
         }
       ]
     },
@@ -29,16 +29,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "4.89 5.06 5.58",
+      "load": "5.48 5.71 6.29",
       "warn": [],
       "running": [
         {
           "job": "r1b_06_Ca3EuFNaO12P3_sp",
           "queue": "r1b",
           "pid": "14566",
-          "elapsed_s": 943042,
-          "elapsed": "10 hari 21j 57mnt",
-          "cpu": "231.8",
+          "elapsed_s": 943944,
+          "elapsed": "10 hari 22j 12mnt",
+          "cpu": "60.9",
           "bfgs": 7,
           "scf_total": 233,
           "last_iter": "iteration # 13 ecut= 80.00 Ry beta= 0.30",
@@ -52,22 +52,22 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "13.62 14.86 15.28 21/302 8031",
+      "load": "12.06 13.69 14.56 2/307 8440",
       "warn": [],
       "running": [
         {
           "job": "r1_01_BaCa6O17P4",
           "queue": "r1",
           "pid": "481",
-          "elapsed_s": 18058,
-          "elapsed": "5j 0mnt",
-          "cpu": "1426",
+          "elapsed_s": 18959,
+          "elapsed": "5j 15mnt",
+          "cpu": "1422",
           "bfgs": 18,
-          "scf_total": 306,
-          "last_iter": "iteration # 12 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 309,
+          "last_iter": "iteration # 15 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796060364
+          "out_mtime": 1796061297
         }
       ]
     },
@@ -75,15 +75,15 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "6.04 6.38 6.41 2/137 4010",
+      "load": "3.36 5.56 6.22 2/138 4324",
       "warn": [],
       "running": [
         {
           "job": "r3_09_resume",
           "queue": "r3",
           "pid": "11",
-          "elapsed_s": 117622,
-          "elapsed": "1 hari 8j 40mnt",
+          "elapsed_s": 118546,
+          "elapsed": "1 hari 8j 55mnt",
           "cpu": "603",
           "bfgs": null,
           "scf_total": 0,
@@ -98,22 +98,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.09 6.08 6.00 5/369 1105398",
+      "load": "6.20 5.92 5.83 6/368 1107560",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 205015,
-          "elapsed": "2 hari 8j 56mnt",
+          "elapsed_s": 205946,
+          "elapsed": "2 hari 9j 12mnt",
           "cpu": "180",
           "bfgs": 7,
-          "scf_total": 152,
-          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 153,
+          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
           "pct": 50,
           "stale": false,
-          "out_mtime": 1796059119
+          "out_mtime": 1796060970
         }
       ]
     },
@@ -121,7 +121,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.94",
+      "load": "0.94",
       "warn": [],
       "running": [],
       "tasks": [
