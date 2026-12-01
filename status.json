@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-01 07:28 WIB",
-  "updated_at_unix": 1796084882,
+  "updated_at_wib": "2026-12-01 07:43 WIB",
+  "updated_at_unix": 1796085786,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "8.07 7.58 7.54 7/1246 900132",
+      "load": "7.84 7.46 7.52 9/1248 905641",
       "warn": [],
       "running": [
         {
           "job": "r2_12_Ca10O25P6",
           "queue": "r2",
           "pid": "682791",
-          "elapsed_s": 35440,
-          "elapsed": "9j 50mnt",
+          "elapsed_s": 36344,
+          "elapsed": "10j 5mnt",
           "cpu": "671",
           "bfgs": 5,
-          "scf_total": 123,
-          "last_iter": "iteration # 5 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 126,
+          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.70",
           "pct": 36,
           "stale": false,
-          "out_mtime": 1796084788
+          "out_mtime": 1796085684
         }
       ]
     },
@@ -39,22 +39,22 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "13.57 14.15 14.44 2/296 18408",
+      "load": "12.71 14.68 14.29 16/304 18750",
       "warn": [],
       "running": [
         {
           "job": "r1_01_BaCa6O17P4",
           "queue": "r1",
           "pid": "481",
-          "elapsed_s": 42371,
-          "elapsed": "11j 46mnt",
-          "cpu": "1405",
-          "bfgs": 23,
-          "scf_total": 374,
-          "last_iter": "iteration # 11 ecut= 80.00 Ry beta= 0.70",
+          "elapsed_s": 43277,
+          "elapsed": "12j 1mnt",
+          "cpu": "1403",
+          "bfgs": 24,
+          "scf_total": 375,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796084524
+          "out_mtime": 1796085011
         }
       ]
     },
@@ -64,7 +64,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "scp collect.sh timeout 60 dtk (serverfisika menggantung)"
+        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
       ],
       "running": []
     },
@@ -72,15 +72,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.01 5.79 5.75 5/367 1162408",
+      "load": "6.14 5.85 5.80 5/372 1164349",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 229373,
-          "elapsed": "2 hari 15j 42mnt",
+          "elapsed_s": 230226,
+          "elapsed": "2 hari 15j 57mnt",
           "cpu": "180",
           "bfgs": 8,
           "scf_total": 170,
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.32",
+      "load": "1.90",
       "warn": [],
       "running": [],
       "tasks": [
