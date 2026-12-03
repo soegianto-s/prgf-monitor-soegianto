@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 02:13 WIB",
-  "updated_at_unix": 1796325181,
+  "updated_at_wib": "2026-12-04 02:27 WIB",
+  "updated_at_unix": 1796326077,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "6.79 7.18 7.10 9/1249 2371051",
+      "load": "7.47 7.34 7.30 10/1245 2376491",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 62598,
-          "elapsed": "17j 23mnt",
-          "cpu": "650",
+          "elapsed_s": 63493,
+          "elapsed": "17j 38mnt",
+          "cpu": "651",
           "bfgs": 15,
-          "scf_total": 260,
-          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 263,
+          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796325165
+          "out_mtime": 1796325978
         }
       ]
     },
@@ -48,26 +48,39 @@
     {
       "id": "serverfisika",
       "name": "serverfisika",
-      "reachable": false,
-      "load": null,
-      "warn": [
-        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
-      ],
-      "running": []
+      "reachable": true,
+      "load": "6.23 4.13 4.12 9/137 22101",
+      "warn": [],
+      "running": [
+        {
+          "job": "r3_09_resume",
+          "queue": "r3",
+          "pid": "11",
+          "elapsed_s": 383132,
+          "elapsed": "4 hari 10j 25mnt",
+          "cpu": "585",
+          "bfgs": null,
+          "scf_total": 0,
+          "last_iter": "",
+          "pct": 0,
+          "stale": false,
+          "out_mtime": 0
+        }
+      ]
     },
     {
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.44 5.68 5.72 5/369 1738274",
+      "load": "5.52 5.84 5.87 5/369 1740440",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 469619,
-          "elapsed": "5 hari 10j 26mnt",
+          "elapsed_s": 470528,
+          "elapsed": "5 hari 10j 42mnt",
           "cpu": "181",
           "bfgs": 21,
           "scf_total": 334,
@@ -82,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.13",
+      "load": "0.57",
       "warn": [],
       "running": [],
       "tasks": [
@@ -208,16 +221,23 @@
     "r2": {
       "label": "Putaran 2 (r2)",
       "total": 30,
-      "done_count": 7,
+      "done_count": 14,
       "running_count": 2,
-      "pending_count": 21,
+      "pending_count": 14,
       "done": [
+        "r2_01_Ca3O8P2",
         "r2_05_Ca5O12P3",
         "r2_07_Ca10O24P6S",
         "r2_10_Ca10O24P6Se",
         "r2_12_Ca10O25P6",
+        "r2_16_Ca2O6PTb",
+        "r2_17_Ca2CeO8P",
+        "r2_18_CaFMgO4P",
+        "r2_19_Ca2H2O6P",
         "r2_20_Ca2O5P",
         "r2_23_Ca4FO12P3Sr",
+        "r2_24_Al2CaO6P",
+        "r2_26_BCaO5P",
         "r2_27_Ca4F3Mg4O17P4"
       ],
       "running": [
@@ -225,7 +245,6 @@
         "r2_13_CCa10O27P6"
       ],
       "pending": [
-        "r2_01_Ca3O8P2",
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
         "r2_06_Ca10ClFO24P6",
@@ -234,15 +253,9 @@
         "r2_11_Ca5HO13P3",
         "r2_14_CCa5O12P3",
         "r2_15_Ca3HfNa4O24P2S4",
-        "r2_16_Ca2O6PTb",
-        "r2_17_Ca2CeO8P",
-        "r2_18_CaFMgO4P",
-        "r2_19_Ca2H2O6P",
         "r2_21_Ca3FNaO12P3Sm",
         "r2_22_Ca9F2NdO24P5Si",
-        "r2_24_Al2CaO6P",
         "r2_25_Ca5F4Mg5O21P5",
-        "r2_26_BCaO5P",
         "r2_28_Ca18F3Nd2O48P9Si3",
         "r2_29_Ca9InO28P7",
         "r2_30_Ca10CsO28P7"
@@ -251,13 +264,40 @@
     },
     "r3": {
       "label": "Putaran 3 (r3)",
-      "total": 23,
-      "done_count": 0,
-      "running_count": 0,
-      "pending_count": 0,
-      "done": [],
-      "running": [],
-      "pending": [],
+      "total": 24,
+      "done_count": 1,
+      "running_count": 1,
+      "pending_count": 22,
+      "done": [
+        "r3_host_tcp"
+      ],
+      "running": [
+        "r3_09_resume"
+      ],
+      "pending": [
+        "r3_01",
+        "r3_02",
+        "r3_03",
+        "r3_04",
+        "r3_05",
+        "r3_06",
+        "r3_07",
+        "r3_08",
+        "r3_09",
+        "r3_10",
+        "r3_11",
+        "r3_12",
+        "r3_13",
+        "r3_14",
+        "r3_15",
+        "r3_16",
+        "r3_17",
+        "r3_18",
+        "r3_19",
+        "r3_20",
+        "r3_21",
+        "r3_host_ha"
+      ],
       "skipped": []
     }
   }
