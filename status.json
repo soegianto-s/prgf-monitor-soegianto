@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 06:27 WIB",
-  "updated_at_unix": 1796340479,
+  "updated_at_wib": "2026-12-04 06:42 WIB",
+  "updated_at_unix": 1796341379,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.80 7.76 7.48 9/1243 2464804",
+      "load": "8.05 6.43 6.71 9/1252 2470195",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 77896,
-          "elapsed": "21j 38mnt",
-          "cpu": "648",
-          "bfgs": 21,
-          "scf_total": 317,
-          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
+          "elapsed_s": 78796,
+          "elapsed": "21j 53mnt",
+          "cpu": "647",
+          "bfgs": 22,
+          "scf_total": 321,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796340257
+          "out_mtime": 1796341214
         }
       ]
     },
@@ -51,7 +51,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "ssh gagal: timeout"
+        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
       ],
       "running": []
     },
@@ -59,22 +59,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.22 5.59 5.73 5/369 1775897",
+      "load": "5.30 5.59 5.72 5/369 1777597",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 485102,
-          "elapsed": "5 hari 14j 45mnt",
+          "elapsed_s": 485817,
+          "elapsed": "5 hari 14j 56mnt",
           "cpu": "181",
           "bfgs": 21,
-          "scf_total": 344,
-          "last_iter": "iteration # 11 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 345,
+          "last_iter": "iteration # 12 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796340159
+          "out_mtime": 1796341303
         }
       ]
     },
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.17",
+      "load": "1.68",
       "warn": [],
       "running": [],
       "tasks": [
