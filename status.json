@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 01:28 WIB",
-  "updated_at_unix": 1796322481,
+  "updated_at_wib": "2026-12-04 01:42 WIB",
+  "updated_at_unix": 1796323379,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.72 7.41 7.29 6/1244 2354447",
+      "load": "7.64 7.33 7.38 9/1246 2359761",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 59897,
-          "elapsed": "16j 38mnt",
+          "elapsed_s": 60796,
+          "elapsed": "16j 53mnt",
           "cpu": "651",
           "bfgs": 14,
-          "scf_total": 249,
-          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 253,
+          "last_iter": "iteration # 11 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796322228
+          "out_mtime": 1796323319
         }
       ]
     },
@@ -49,15 +49,15 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "6.16 5.13 5.49 2/138 21175",
+      "load": "5.10 5.52 5.80 9/137 21451",
       "warn": [],
       "running": [
         {
           "job": "r3_09_resume",
           "queue": "r3",
           "pid": "11",
-          "elapsed_s": 379539,
-          "elapsed": "4 hari 9j 25mnt",
+          "elapsed_s": 380445,
+          "elapsed": "4 hari 9j 40mnt",
           "cpu": "587",
           "bfgs": null,
           "scf_total": 0,
@@ -72,22 +72,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.31 5.26 5.43 2/367 1732065",
+      "load": "5.71 5.37 5.33 5/371 1734133",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 466936,
-          "elapsed": "5 hari 9j 42mnt",
+          "elapsed_s": 467844,
+          "elapsed": "5 hari 9j 57mnt",
           "cpu": "181",
-          "bfgs": 20,
-          "scf_total": 333,
-          "last_iter": "iteration # 13 ecut= 80.00 Ry beta= 0.70",
+          "bfgs": 21,
+          "scf_total": 334,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796322456
+          "out_mtime": 1796323146
         }
       ]
     },
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.71",
+      "load": "1.18",
       "warn": [],
       "running": [],
       "tasks": [
