@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 14:12 WIB",
-  "updated_at_unix": 1796368378,
+  "updated_at_wib": "2026-12-04 14:27 WIB",
+  "updated_at_unix": 1796369277,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.40 6.91 7.12 9/1245 2636699",
+      "load": "5.91 7.11 6.97 10/1249 2642329",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 105795,
-          "elapsed": "1 hari 5j 23mnt",
+          "elapsed_s": 106694,
+          "elapsed": "1 hari 5j 38mnt",
           "cpu": "644",
-          "bfgs": 32,
-          "scf_total": 431,
-          "last_iter": "iteration # 12 ecut= 80.00 Ry beta= 0.70",
+          "bfgs": 33,
+          "scf_total": 434,
+          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796368298
+          "out_mtime": 1796369279
         }
       ]
     },
@@ -59,22 +59,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.12 5.93 5.94 5/430 1915780",
+      "load": "6.24 5.77 5.80 5/432 1919911",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 513002,
-          "elapsed": "5 hari 22j 30mnt",
+          "elapsed_s": 513901,
+          "elapsed": "5 hari 22j 45mnt",
           "cpu": "181",
           "bfgs": 23,
-          "scf_total": 361,
-          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 362,
+          "last_iter": "iteration # 3 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796368321
+          "out_mtime": 1796369159
         }
       ]
     },
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.37",
+      "load": "0.27",
       "warn": [],
       "running": [],
       "tasks": [
