@@ -1,21 +1,21 @@
 {
-  "updated_at_wib": "2026-12-05 01:42 WIB",
-  "updated_at_unix": 1796409776,
+  "updated_at_wib": "2026-12-05 01:57 WIB",
+  "updated_at_unix": 1796410679,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.52 2.40 2.32 2/1235 2893510",
+      "load": "2.67 2.35 2.27 3/1239 2899273",
       "warn": [],
       "running": [
         {
           "job": "ref_La",
           "queue": null,
           "pid": "2869607",
-          "elapsed_s": 3740,
-          "elapsed": "1j 2mnt",
-          "cpu": "181",
+          "elapsed_s": 4641,
+          "elapsed": "1j 17mnt",
+          "cpu": "180",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -58,18 +58,31 @@
     {
       "id": "gamma",
       "name": "Gamma",
-      "reachable": false,
-      "load": null,
-      "warn": [
-        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
-      ],
-      "running": []
+      "reachable": true,
+      "load": "5.72 5.74 5.89 5/433 2100145",
+      "warn": [],
+      "running": [
+        {
+          "job": "r2_13_CCa10O27P6",
+          "queue": "r2",
+          "pid": "623380",
+          "elapsed_s": 555134,
+          "elapsed": "6 hari 10j 12mnt",
+          "cpu": "181",
+          "bfgs": 25,
+          "scf_total": 386,
+          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.70",
+          "pct": 95,
+          "stale": false,
+          "out_mtime": 1796410666
+        }
+      ]
     },
     {
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.13",
+      "load": "0.09",
       "warn": [],
       "running": [],
       "tasks": [
@@ -195,9 +208,9 @@
     "r2": {
       "label": "Putaran 2 (r2)",
       "total": 30,
-      "done_count": 7,
-      "running_count": 0,
-      "pending_count": 23,
+      "done_count": 8,
+      "running_count": 1,
+      "pending_count": 21,
       "done": [
         "r2_02_Ca5FO12P3",
         "r2_05_Ca5O12P3",
@@ -205,9 +218,12 @@
         "r2_10_Ca10O24P6Se",
         "r2_12_Ca10O25P6",
         "r2_20_Ca2O5P",
+        "r2_23_Ca4FO12P3Sr",
         "r2_27_Ca4F3Mg4O17P4"
       ],
-      "running": [],
+      "running": [
+        "r2_13_CCa10O27P6"
+      ],
       "pending": [
         "r2_01_Ca3O8P2",
         "r2_03_Ca14F3MnO36P9",
@@ -216,7 +232,6 @@
         "r2_08_Ca5ClO12P3",
         "r2_09_Ca5O13P3",
         "r2_11_Ca5HO13P3",
-        "r2_13_CCa10O27P6",
         "r2_14_CCa5O12P3",
         "r2_15_Ca3HfNa4O24P2S4",
         "r2_16_Ca2O6PTb",
@@ -225,7 +240,6 @@
         "r2_19_Ca2H2O6P",
         "r2_21_Ca3FNaO12P3Sm",
         "r2_22_Ca9F2NdO24P5Si",
-        "r2_23_Ca4FO12P3Sr",
         "r2_24_Al2CaO6P",
         "r2_25_Ca5F4Mg5O21P5",
         "r2_26_BCaO5P",
