@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 17:13 WIB",
-  "updated_at_unix": 1796379182,
+  "updated_at_wib": "2026-12-04 17:28 WIB",
+  "updated_at_unix": 1796380080,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.99 8.00 7.57 2/1247 2703166",
+      "load": "8.19 7.10 7.19 9/1247 2708619",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 116598,
-          "elapsed": "1 hari 8j 23mnt",
+          "elapsed_s": 117496,
+          "elapsed": "1 hari 8j 38mnt",
           "cpu": "645",
           "bfgs": 34,
-          "scf_total": 470,
-          "last_iter": "iteration # 22 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 475,
+          "last_iter": "iteration # 27 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796378733
+          "out_mtime": 1796379952
         }
       ]
     },
@@ -39,16 +39,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "19.29 21.19 21.46 17/290 3472",
+      "load": "23.18 23.22 22.46 17/296 4001",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "469",
-          "elapsed_s": 5442,
-          "elapsed": "1j 30mnt",
-          "cpu": "1556",
+          "elapsed_s": 6339,
+          "elapsed": "1j 45mnt",
+          "cpu": "1561",
           "bfgs": null,
           "scf_total": 2,
           "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.79",
+      "load": "0.61",
       "warn": [],
       "running": [],
       "tasks": [
