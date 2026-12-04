@@ -1,20 +1,20 @@
 {
-  "updated_at_wib": "2026-12-04 21:57 WIB",
-  "updated_at_unix": 1796396279,
+  "updated_at_wib": "2026-12-04 22:12 WIB",
+  "updated_at_unix": 1796397175,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "3.24 3.31 3.32 5/1233 2809160",
+      "load": "3.03 3.12 3.21 4/1234 2814825",
       "warn": [],
       "running": [
         {
           "job": "ref_Cl",
           "queue": null,
           "pid": "2784618",
-          "elapsed_s": 3923,
-          "elapsed": "1j 5mnt",
+          "elapsed_s": 4819,
+          "elapsed": "1j 20mnt",
           "cpu": "281",
           "bfgs": null,
           "scf_total": 0,
@@ -39,16 +39,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "22.27 21.92 21.71 17/297 3314",
+      "load": "20.97 21.07 21.60 17/302 3780",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "453",
-          "elapsed_s": 5089,
-          "elapsed": "1j 24mnt",
-          "cpu": "1561",
+          "elapsed_s": 5985,
+          "elapsed": "1j 39mnt",
+          "cpu": "1565",
           "bfgs": null,
           "scf_total": 2,
           "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
@@ -72,22 +72,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.66 5.74 5.84 5/433 2037622",
+      "load": "6.22 6.05 5.91 5/433 2041502",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 540902,
-          "elapsed": "6 hari 6j 15mnt",
+          "elapsed_s": 541799,
+          "elapsed": "6 hari 6j 29mnt",
           "cpu": "181",
           "bfgs": 24,
-          "scf_total": 377,
-          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 378,
+          "last_iter": "iteration # 10 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796395949
+          "out_mtime": 1796396850
         }
       ]
     },
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.12",
+      "load": "0.15",
       "warn": [],
       "running": [],
       "tasks": [
