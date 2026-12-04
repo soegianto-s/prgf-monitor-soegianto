@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 15:13 WIB",
-  "updated_at_unix": 1796371982,
+  "updated_at_wib": "2026-12-04 15:27 WIB",
+  "updated_at_unix": 1796372875,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "6.23 7.23 7.20 11/1248 2659019",
+      "load": "7.64 6.30 6.64 11/1257 2664439",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 109399,
-          "elapsed": "1 hari 6j 23mnt",
+          "elapsed_s": 110291,
+          "elapsed": "1 hari 6j 38mnt",
           "cpu": "643",
           "bfgs": 34,
-          "scf_total": 444,
-          "last_iter": "iteration # 4 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 449,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796371637
+          "out_mtime": 1796372837
         }
       ]
     },
@@ -59,22 +59,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.48 5.57 5.73 5/430 1931664",
+      "load": "6.09 5.93 5.92 6/434 1935661",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 516609,
-          "elapsed": "5 hari 23j 30mnt",
+          "elapsed_s": 517500,
+          "elapsed": "5 hari 23j 45mnt",
           "cpu": "181",
           "bfgs": 23,
-          "scf_total": 364,
-          "last_iter": "iteration # 5 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 365,
+          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796371853
+          "out_mtime": 1796372993
         }
       ]
     },
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.69",
+      "load": "0.76",
       "warn": [],
       "running": [],
       "tasks": [
