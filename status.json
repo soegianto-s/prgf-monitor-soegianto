@@ -1,20 +1,20 @@
 {
-  "updated_at_wib": "2026-12-04 21:43 WIB",
-  "updated_at_unix": 1796395391,
+  "updated_at_wib": "2026-12-04 21:57 WIB",
+  "updated_at_unix": 1796396279,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "3.56 3.37 3.34 4/1236 2803676",
+      "load": "3.24 3.31 3.32 5/1233 2809160",
       "warn": [],
       "running": [
         {
           "job": "ref_Cl",
           "queue": null,
           "pid": "2784618",
-          "elapsed_s": 3034,
-          "elapsed": "50mnt",
+          "elapsed_s": 3923,
+          "elapsed": "1j 5mnt",
           "cpu": "281",
           "bfgs": null,
           "scf_total": 0,
@@ -39,22 +39,22 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "23.98 22.75 22.31 17/298 2815",
+      "load": "22.27 21.92 21.71 17/297 3314",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "453",
-          "elapsed_s": 4200,
-          "elapsed": "1j 10mnt",
-          "cpu": "1570",
+          "elapsed_s": 5089,
+          "elapsed": "1j 24mnt",
+          "cpu": "1561",
           "bfgs": null,
-          "scf_total": 1,
-          "last_iter": "iteration # 1 ecut= 60.00 Ry beta= 0.70",
+          "scf_total": 2,
+          "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
           "pct": 1,
           "stale": false,
-          "out_mtime": 1796391224
+          "out_mtime": 1796395302
         }
       ]
     },
@@ -72,22 +72,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.96 5.99 6.00 5/431 2033714",
+      "load": "5.66 5.74 5.84 5/433 2037622",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 540015,
-          "elapsed": "6 hari 6j 0mnt",
+          "elapsed_s": 540902,
+          "elapsed": "6 hari 6j 15mnt",
           "cpu": "181",
           "bfgs": 24,
-          "scf_total": 376,
-          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 377,
+          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796392663
+          "out_mtime": 1796395949
         }
       ]
     },
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.90",
+      "load": "0.12",
       "warn": [],
       "running": [],
       "tasks": [
