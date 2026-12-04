@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-04 06:58 WIB",
-  "updated_at_unix": 1796342284,
+  "updated_at_wib": "2026-12-04 07:13 WIB",
+  "updated_at_unix": 1796343190,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "7.51 7.44 7.29 9/1243 2475756",
+      "load": "7.97 7.21 7.27 11/1248 2481403",
       "warn": [],
       "running": [
         {
           "job": "r2_02_Ca5FO12P3",
           "queue": "r2",
           "pid": "1984700",
-          "elapsed_s": 79700,
-          "elapsed": "22j 8mnt",
+          "elapsed_s": 80607,
+          "elapsed": "22j 23mnt",
           "cpu": "648",
           "bfgs": 22,
-          "scf_total": 324,
-          "last_iter": "iteration # 4 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 328,
+          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796342163
+          "out_mtime": 1796343104
         }
       ]
     },
@@ -51,7 +51,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "scp collect.sh timeout 60 dtk (serverfisika menggantung)"
+        "ssh gagal: timeout"
       ],
       "running": []
     },
@@ -59,22 +59,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.89 5.71 5.69 5/368 1779810",
+      "load": "4.55 4.84 5.33 2/370 1782241",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 486772,
-          "elapsed": "5 hari 15j 12mnt",
+          "elapsed_s": 487812,
+          "elapsed": "5 hari 15j 30mnt",
           "cpu": "181",
-          "bfgs": 21,
+          "bfgs": 22,
           "scf_total": 346,
           "last_iter": "iteration # 13 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796341971
+          "out_mtime": 1796343375
         }
       ]
     },
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.18",
+      "load": "0.27",
       "warn": [],
       "running": [],
       "tasks": [
