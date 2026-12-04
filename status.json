@@ -1,21 +1,21 @@
 {
-  "updated_at_wib": "2026-12-05 00:43 WIB",
-  "updated_at_unix": 1796406183,
+  "updated_at_wib": "2026-12-05 00:58 WIB",
+  "updated_at_unix": 1796407082,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.41 2.98 3.20 5/1236 2870957",
+      "load": "2.40 2.38 2.67 2/1235 2876732",
       "warn": [],
       "running": [
         {
           "job": "ref_La",
           "queue": null,
           "pid": "2869607",
-          "elapsed_s": 146,
-          "elapsed": "2mnt",
-          "cpu": "193",
+          "elapsed_s": 1045,
+          "elapsed": "17mnt",
+          "cpu": "185",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -51,7 +51,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
+        "ssh gagal: exit 255, stdout kosong"
       ],
       "running": []
     },
@@ -59,15 +59,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.00 5.80 5.75 5/435 2080500",
+      "load": "5.91 5.97 5.97 5/432 2084492",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 550628,
-          "elapsed": "6 hari 8j 57mnt",
+          "elapsed_s": 551554,
+          "elapsed": "6 hari 9j 12mnt",
           "cpu": "181",
           "bfgs": 25,
           "scf_total": 383,
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.83",
+      "load": "0.13",
       "warn": [],
       "running": [],
       "tasks": [
