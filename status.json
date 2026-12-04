@@ -1,20 +1,20 @@
 {
-  "updated_at_wib": "2026-12-04 21:12 WIB",
-  "updated_at_unix": 1796393576,
+  "updated_at_wib": "2026-12-04 21:28 WIB",
+  "updated_at_unix": 1796394495,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "3.78 3.34 3.22 6/1249 2792633",
+      "load": "3.45 3.42 3.32 4/1233 2798268",
       "warn": [],
       "running": [
         {
           "job": "ref_Cl",
           "queue": null,
           "pid": "2784618",
-          "elapsed_s": 1220,
-          "elapsed": "20mnt",
+          "elapsed_s": 2138,
+          "elapsed": "35mnt",
           "cpu": "281",
           "bfgs": null,
           "scf_total": 0,
@@ -39,16 +39,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "23.21 22.60 20.65 18/303 1876",
+      "load": "21.88 22.28 21.67 32/290 2369",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "453",
-          "elapsed_s": 2386,
-          "elapsed": "39mnt",
-          "cpu": "1558",
+          "elapsed_s": 3304,
+          "elapsed": "55mnt",
+          "cpu": "1565",
           "bfgs": null,
           "scf_total": 1,
           "last_iter": "iteration # 1 ecut= 60.00 Ry beta= 0.70",
@@ -74,7 +74,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "ssh gagal: unexpected EOF\nConnection closed by UNKNOWN port 65535"
+        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
       ],
       "running": []
     },
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.27",
+      "load": "0.33",
       "warn": [],
       "running": [],
       "tasks": [
