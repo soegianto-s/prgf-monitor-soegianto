@@ -1,21 +1,21 @@
 {
-  "updated_at_wib": "2026-12-05 00:27 WIB",
-  "updated_at_unix": 1796405278,
+  "updated_at_wib": "2026-12-05 00:43 WIB",
+  "updated_at_unix": 1796406183,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "3.61 3.36 3.34 5/1232 2865493",
+      "load": "2.41 2.98 3.20 5/1236 2870957",
       "warn": [],
       "running": [
         {
-          "job": "ref_In",
+          "job": "ref_La",
           "queue": null,
-          "pid": "2841418",
-          "elapsed_s": 3767,
-          "elapsed": "1j 2mnt",
-          "cpu": "289",
+          "pid": "2869607",
+          "elapsed_s": 146,
+          "elapsed": "2mnt",
+          "cpu": "193",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -51,7 +51,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "ssh gagal: exit 255, stdout kosong"
+        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
       ],
       "running": []
     },
@@ -59,22 +59,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.47 5.83 5.83 6/445 2076540",
+      "load": "6.00 5.80 5.75 5/435 2080500",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 549731,
-          "elapsed": "6 hari 8j 42mnt",
+          "elapsed_s": 550628,
+          "elapsed": "6 hari 8j 57mnt",
           "cpu": "181",
           "bfgs": 25,
-          "scf_total": 382,
-          "last_iter": "iteration # 4 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 383,
+          "last_iter": "iteration # 5 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796404781
+          "out_mtime": 1796405808
         }
       ]
     },
@@ -82,7 +82,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.21",
+      "load": "0.83",
       "warn": [],
       "running": [],
       "tasks": [
