@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-05 11:42 WIB",
-  "updated_at_unix": 1796445775,
+  "updated_at_wib": "2026-12-05 11:58 WIB",
+  "updated_at_unix": 1796446681,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.46 2.52 2.44 3/1238 3124105",
+      "load": "2.31 2.32 2.36 4/1236 3130085",
       "warn": [],
       "running": [
         {
           "job": "ref_Mn",
           "queue": "ref3",
           "pid": "2909497",
-          "elapsed_s": 33425,
-          "elapsed": "9j 17mnt",
+          "elapsed_s": 34332,
+          "elapsed": "9j 32mnt",
           "cpu": "191",
           "bfgs": 3,
-          "scf_total": 87,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 89,
+          "last_iter": "iteration # 3 ecut= 80.00 Ry beta= 0.70",
           "pct": 21,
           "stale": false,
-          "out_mtime": 1796445144
+          "out_mtime": 1796446651
         }
       ]
     },
@@ -39,22 +39,22 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "17.28 17.16 16.71 17/300 16050",
+      "load": "17.29 16.81 16.61 17/308 16707",
       "warn": [],
       "running": [
         {
           "job": "r1_07_recheck",
           "queue": "r1",
           "pid": "7420",
-          "elapsed_s": 12969,
-          "elapsed": "3j 36mnt",
-          "cpu": "1472",
+          "elapsed_s": 13875,
+          "elapsed": "3j 51mnt",
+          "cpu": "1473",
           "bfgs": null,
-          "scf_total": 26,
-          "last_iter": "iteration # 26 ecut= 100.00 Ry beta= 0.70",
-          "pct": 17,
+          "scf_total": 28,
+          "last_iter": "iteration # 28 ecut= 100.00 Ry beta= 0.70",
+          "pct": 19,
           "stale": false,
-          "out_mtime": 1796444466
+          "out_mtime": 1796446257
         }
       ]
     },
@@ -64,7 +64,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
+        "ssh gagal: exit 255, stdout kosong"
       ],
       "running": []
     },
@@ -72,15 +72,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.13 5.60 5.87 5/436 2255379",
+      "load": "5.93 6.06 5.99 5/436 2259462",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 590222,
-          "elapsed": "6 hari 19j 57mnt",
+          "elapsed_s": 591136,
+          "elapsed": "6 hari 20j 12mnt",
           "cpu": "181",
           "bfgs": 27,
           "scf_total": 409,
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.35",
+      "load": "0.76",
       "warn": [],
       "running": [],
       "tasks": [
