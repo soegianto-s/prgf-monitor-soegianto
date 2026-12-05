@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-06 05:57 WIB",
-  "updated_at_unix": 1796511476,
+  "updated_at_wib": "2026-12-06 06:12 WIB",
+  "updated_at_unix": 1796512378,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.93 2.50 2.41 3/1238 3549963",
+      "load": "2.70 2.40 2.36 3/1239 3555841",
       "warn": [],
       "running": [
         {
           "job": "ref_Mn",
           "queue": "ref3",
           "pid": "2909497",
-          "elapsed_s": 99127,
-          "elapsed": "1 hari 3j 32mnt",
+          "elapsed_s": 100029,
+          "elapsed": "1 hari 3j 47mnt",
           "cpu": "191",
           "bfgs": 13,
-          "scf_total": 253,
-          "last_iter": "iteration # 12 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 256,
+          "last_iter": "iteration # 15 ecut= 80.00 Ry beta= 0.70",
           "pct": 93,
           "stale": false,
-          "out_mtime": 1796511290
+          "out_mtime": 1796512132
         }
       ]
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.48 5.79 5.86 8/445 2542823",
+      "load": "4.69 5.66 5.88 5/434 2546755",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 655927,
-          "elapsed": "7 hari 14j 12mnt",
+          "elapsed_s": 656827,
+          "elapsed": "7 hari 14j 27mnt",
           "cpu": "180",
           "bfgs": 30,
-          "scf_total": 452,
-          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 453,
+          "last_iter": "iteration # 9 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796510153
+          "out_mtime": 1796512412
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.95",
+      "load": "0.27",
       "warn": [],
       "running": [],
       "tasks": [
