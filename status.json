@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-05 21:58 WIB",
-  "updated_at_unix": 1796482691,
+  "updated_at_wib": "2026-12-05 22:12 WIB",
+  "updated_at_unix": 1796483576,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.95 2.45 2.34 3/1238 3363512",
+      "load": "2.40 2.39 2.31 3/1233 3369314",
       "warn": [],
       "running": [
         {
           "job": "ref_Mn",
           "queue": "ref3",
           "pid": "2909497",
-          "elapsed_s": 70341,
-          "elapsed": "19j 32mnt",
+          "elapsed_s": 71227,
+          "elapsed": "19j 47mnt",
           "cpu": "191",
-          "bfgs": 8,
-          "scf_total": 181,
-          "last_iter": "iteration # 17 ecut= 80.00 Ry beta= 0.70",
-          "pct": 57,
+          "bfgs": 9,
+          "scf_total": 182,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 64,
           "stale": false,
-          "out_mtime": 1796482620
+          "out_mtime": 1796483126
         }
       ]
     },
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/126 268",
+      "load": "0.08 0.02 0.01 1/125 268",
       "warn": [],
       "running": []
     },
@@ -57,15 +57,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.21 5.92 5.84 5/436 2416543",
+      "load": "6.30 5.96 5.91 5/436 2420375",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 627136,
-          "elapsed": "7 hari 6j 12mnt",
+          "elapsed_s": 628022,
+          "elapsed": "7 hari 6j 27mnt",
           "cpu": "180",
           "bfgs": 29,
           "scf_total": 434,
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.21",
+      "load": "1.16",
       "warn": [],
       "running": [],
       "tasks": [
