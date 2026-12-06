@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-06 10:27 WIB",
-  "updated_at_unix": 1796527677,
+  "updated_at_wib": "2026-12-06 10:42 WIB",
+  "updated_at_unix": 1796528576,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.41 2.32 2.32 3/1238 3655091",
+      "load": "2.61 2.51 2.38 3/1237 3660680",
       "warn": [],
       "running": [
         {
           "job": "ref_Mn",
           "queue": "ref3",
           "pid": "2909497",
-          "elapsed_s": 115327,
-          "elapsed": "1 hari 8j 2mnt",
+          "elapsed_s": 116227,
+          "elapsed": "1 hari 8j 17mnt",
           "cpu": "191",
           "bfgs": 15,
-          "scf_total": 293,
-          "last_iter": "iteration # 10 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 296,
+          "last_iter": "iteration # 13 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796527389
+          "out_mtime": 1796528186
         }
       ]
     },
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.16 0.03 0.01 1/124 268",
       "warn": [],
       "running": []
     },
@@ -59,7 +59,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
+        "ssh gagal: unexpected EOF\nConnection closed by UNKNOWN port 65535"
       ],
       "running": []
     },
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.13",
+      "load": "2.01",
       "warn": [],
       "running": [],
       "tasks": [
