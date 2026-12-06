@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-06 16:27 WIB",
-  "updated_at_unix": 1796549275,
+  "updated_at_wib": "2026-12-06 16:42 WIB",
+  "updated_at_unix": 1796550176,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.24 2.22 2.22 3/1236 3795186",
+      "load": "2.53 2.27 2.23 2/1238 3800765",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 7792,
-          "elapsed": "2j 9mnt",
-          "cpu": "184",
+          "elapsed_s": 8692,
+          "elapsed": "2j 24mnt",
+          "cpu": "183",
           "bfgs": null,
-          "scf_total": 8,
-          "last_iter": "iteration # 8 ecut= 80.00 Ry beta= 0.70",
-          "pct": 5,
+          "scf_total": 10,
+          "last_iter": "iteration # 10 ecut= 80.00 Ry beta= 0.70",
+          "pct": 7,
           "stale": false,
-          "out_mtime": 1796548815
+          "out_mtime": 1796550175
         }
       ]
     },
@@ -49,25 +49,38 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.08 0.02 0.01 1/125 268",
       "warn": [],
       "running": []
     },
     {
       "id": "gamma",
       "name": "Gamma",
-      "reachable": false,
-      "load": null,
-      "warn": [
-        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
-      ],
-      "running": []
+      "reachable": true,
+      "load": "6.01 5.66 5.44 5/437 2711814",
+      "warn": [],
+      "running": [
+        {
+          "job": "r2_13_CCa10O27P6",
+          "queue": "r2",
+          "pid": "623380",
+          "elapsed_s": 694619,
+          "elapsed": "8 hari 0j 56mnt",
+          "cpu": "180",
+          "bfgs": 33,
+          "scf_total": 476,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 95,
+          "stale": false,
+          "out_mtime": 1796549662
+        }
+      ]
     },
     {
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.28",
+      "load": "1.62",
       "warn": [],
       "running": [],
       "tasks": [
@@ -210,9 +223,9 @@
     "r2": {
       "label": "Putaran 2 (r2)",
       "total": 30,
-      "done_count": 14,
-      "running_count": 0,
-      "pending_count": 16,
+      "done_count": 15,
+      "running_count": 1,
+      "pending_count": 14,
       "done": [
         "r2_01_Ca3O8P2",
         "r2_02_Ca5FO12P3",
@@ -225,11 +238,14 @@
         "r2_18_CaFMgO4P",
         "r2_19_Ca2H2O6P",
         "r2_20_Ca2O5P",
+        "r2_23_Ca4FO12P3Sr",
         "r2_24_Al2CaO6P",
         "r2_26_BCaO5P",
         "r2_27_Ca4F3Mg4O17P4"
       ],
-      "running": [],
+      "running": [
+        "r2_13_CCa10O27P6"
+      ],
       "pending": [
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
@@ -237,12 +253,10 @@
         "r2_08_Ca5ClO12P3",
         "r2_09_Ca5O13P3",
         "r2_11_Ca5HO13P3",
-        "r2_13_CCa10O27P6",
         "r2_14_CCa5O12P3",
         "r2_15_Ca3HfNa4O24P2S4",
         "r2_21_Ca3FNaO12P3Sm",
         "r2_22_Ca9F2NdO24P5Si",
-        "r2_23_Ca4FO12P3Sr",
         "r2_25_Ca5F4Mg5O21P5",
         "r2_28_Ca18F3Nd2O48P9Si3",
         "r2_29_Ca9InO28P7",
