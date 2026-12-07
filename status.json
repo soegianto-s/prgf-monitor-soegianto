@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-07 11:27 WIB",
-  "updated_at_unix": 1796617676,
+  "updated_at_wib": "2026-12-07 11:42 WIB",
+  "updated_at_unix": 1796618576,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.48 2.35 2.33 3/1237 48404",
+      "load": "2.31 2.32 2.30 4/1238 53996",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 76193,
-          "elapsed": "21j 9mnt",
+          "elapsed_s": 77092,
+          "elapsed": "21j 24mnt",
           "cpu": "182",
           "bfgs": 6,
-          "scf_total": 87,
-          "last_iter": "iteration # 4 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 88,
+          "last_iter": "iteration # 5 ecut= 80.00 Ry beta= 0.70",
           "pct": 43,
           "stale": false,
-          "out_mtime": 1796617363
+          "out_mtime": 1796618096
         }
       ]
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.77 5.89 5.92 6/483 3019355",
+      "load": "5.63 6.15 6.04 8/485 3024438",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 762129,
-          "elapsed": "8 hari 19j 42mnt",
+          "elapsed_s": 763022,
+          "elapsed": "8 hari 19j 57mnt",
           "cpu": "180",
           "bfgs": 36,
-          "scf_total": 518,
-          "last_iter": "iteration # 3 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 519,
+          "last_iter": "iteration # 4 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796616005
+          "out_mtime": 1796617866
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.23",
+      "load": "1.50",
       "warn": [],
       "running": [],
       "tasks": [
