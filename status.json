@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-08 00:58 WIB",
-  "updated_at_unix": 1796666280,
+  "updated_at_wib": "2026-12-08 01:12 WIB",
+  "updated_at_unix": 1796667174,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.27 2.24 2.27 3/1239 363425",
+      "load": "2.06 2.31 2.33 4/1237 369186",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 124797,
-          "elapsed": "1 hari 10j 39mnt",
+          "elapsed_s": 125691,
+          "elapsed": "1 hari 10j 54mnt",
           "cpu": "182",
-          "bfgs": 10,
-          "scf_total": 142,
-          "last_iter": "iteration # 12 ecut= 80.00 Ry beta= 0.70",
-          "pct": 71,
+          "bfgs": 11,
+          "scf_total": 143,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 79,
           "stale": false,
-          "out_mtime": 1796666126
+          "out_mtime": 1796666333
         }
       ]
     },
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.24 0.05 0.02 1/126 268",
+      "load": "0.08 0.02 0.01 1/125 268",
       "warn": [],
       "running": []
     },
@@ -57,15 +57,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.31 5.50 5.38 5/431 3241713",
+      "load": "5.55 5.83 5.71 6/432 3245605",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 810726,
-          "elapsed": "9 hari 9j 12mnt",
+          "elapsed_s": 811620,
+          "elapsed": "9 hari 9j 27mnt",
           "cpu": "180",
           "bfgs": 39,
           "scf_total": 549,
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.70",
+      "load": "0.29",
       "warn": [],
       "running": [],
       "tasks": [
