@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-09 02:12 WIB",
-  "updated_at_unix": 1796757175,
+  "updated_at_wib": "2026-12-09 02:27 WIB",
+  "updated_at_unix": 1796758078,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.50 2.43 2.34 3/1241 944819",
+      "load": "2.29 2.29 2.32 4/1239 950713",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 215692,
-          "elapsed": "2 hari 11j 54mnt",
+          "elapsed_s": 216595,
+          "elapsed": "2 hari 12j 9mnt",
           "cpu": "182",
           "bfgs": 19,
-          "scf_total": 243,
-          "last_iter": "iteration # 10 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 244,
+          "last_iter": "iteration # 11 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796756768
+          "out_mtime": 1796758037
         }
       ]
     },
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.00 0.00 0.00 1/124 268",
+      "load": "0.08 0.02 0.01 1/124 268",
       "warn": [],
       "running": []
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.74 6.22 6.05 9/430 3638345",
+      "load": "3.24 4.77 5.40 2/431 3642427",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 901628,
-          "elapsed": "10 hari 10j 27mnt",
+          "elapsed_s": 902533,
+          "elapsed": "10 hari 10j 42mnt",
           "cpu": "180",
           "bfgs": 43,
           "scf_total": 604,
           "last_iter": "iteration # 10 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796756757
+          "out_mtime": 1796757690
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.24",
+      "load": "1.88",
       "warn": [],
       "running": [],
       "tasks": [
