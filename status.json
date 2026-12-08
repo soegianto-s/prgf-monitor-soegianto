@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-09 00:27 WIB",
-  "updated_at_unix": 1796750876,
+  "updated_at_wib": "2026-12-09 00:42 WIB",
+  "updated_at_unix": 1796751775,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.22 2.32 2.34 4/1240 904902",
+      "load": "2.43 2.34 2.30 3/1240 910433",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 209393,
-          "elapsed": "2 hari 10j 9mnt",
+          "elapsed_s": 210292,
+          "elapsed": "2 hari 10j 24mnt",
           "cpu": "182",
           "bfgs": 19,
-          "scf_total": 235,
-          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 236,
+          "last_iter": "iteration # 3 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796750648
+          "out_mtime": 1796751443
         }
       ]
     },
@@ -48,39 +48,28 @@
     {
       "id": "serverfisika",
       "name": "serverfisika",
-      "reachable": true,
-      "load": "0.00 0.00 0.00 1/124 268",
-      "warn": [],
+      "reachable": false,
+      "load": null,
+      "warn": [
+        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
+      ],
       "running": []
     },
     {
       "id": "gamma",
       "name": "Gamma",
-      "reachable": true,
-      "load": "6.96 6.18 6.01 6/430 3611005",
-      "warn": [],
-      "running": [
-        {
-          "job": "r2_13_CCa10O27P6",
-          "queue": "r2",
-          "pid": "623380",
-          "elapsed_s": 895321,
-          "elapsed": "10 hari 8j 42mnt",
-          "cpu": "180",
-          "bfgs": 43,
-          "scf_total": 600,
-          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
-          "pct": 95,
-          "stale": false,
-          "out_mtime": 1796749787
-        }
-      ]
+      "reachable": false,
+      "load": null,
+      "warn": [
+        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
+      ],
+      "running": []
     },
     {
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.17",
+      "load": "2.07",
       "warn": [],
       "running": [],
       "tasks": [
@@ -223,41 +212,40 @@
     "r2": {
       "label": "Putaran 2 (r2)",
       "total": 30,
-      "done_count": 15,
-      "running_count": 1,
-      "pending_count": 14,
+      "done_count": 7,
+      "running_count": 0,
+      "pending_count": 23,
       "done": [
-        "r2_01_Ca3O8P2",
         "r2_02_Ca5FO12P3",
         "r2_05_Ca5O12P3",
         "r2_07_Ca10O24P6S",
         "r2_10_Ca10O24P6Se",
         "r2_12_Ca10O25P6",
-        "r2_16_Ca2O6PTb",
-        "r2_17_Ca2CeO8P",
-        "r2_18_CaFMgO4P",
-        "r2_19_Ca2H2O6P",
         "r2_20_Ca2O5P",
-        "r2_23_Ca4FO12P3Sr",
-        "r2_24_Al2CaO6P",
-        "r2_26_BCaO5P",
         "r2_27_Ca4F3Mg4O17P4"
       ],
-      "running": [
-        "r2_13_CCa10O27P6"
-      ],
+      "running": [],
       "pending": [
+        "r2_01_Ca3O8P2",
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
         "r2_06_Ca10ClFO24P6",
         "r2_08_Ca5ClO12P3",
         "r2_09_Ca5O13P3",
         "r2_11_Ca5HO13P3",
+        "r2_13_CCa10O27P6",
         "r2_14_CCa5O12P3",
         "r2_15_Ca3HfNa4O24P2S4",
+        "r2_16_Ca2O6PTb",
+        "r2_17_Ca2CeO8P",
+        "r2_18_CaFMgO4P",
+        "r2_19_Ca2H2O6P",
         "r2_21_Ca3FNaO12P3Sm",
         "r2_22_Ca9F2NdO24P5Si",
+        "r2_23_Ca4FO12P3Sr",
+        "r2_24_Al2CaO6P",
         "r2_25_Ca5F4Mg5O21P5",
+        "r2_26_BCaO5P",
         "r2_28_Ca18F3Nd2O48P9Si3",
         "r2_29_Ca9InO28P7",
         "r2_30_Ca10CsO28P7"
@@ -266,39 +254,13 @@
     },
     "r3": {
       "label": "Putaran 3 (r3)",
-      "total": 24,
-      "done_count": 1,
+      "total": 23,
+      "done_count": 0,
       "running_count": 0,
-      "pending_count": 23,
-      "done": [
-        "r3_host_tcp"
-      ],
+      "pending_count": 0,
+      "done": [],
       "running": [],
-      "pending": [
-        "r3_01",
-        "r3_02",
-        "r3_03",
-        "r3_04",
-        "r3_05",
-        "r3_06",
-        "r3_07",
-        "r3_08",
-        "r3_09",
-        "r3_09_resume",
-        "r3_10",
-        "r3_11",
-        "r3_12",
-        "r3_13",
-        "r3_14",
-        "r3_15",
-        "r3_16",
-        "r3_17",
-        "r3_18",
-        "r3_19",
-        "r3_20",
-        "r3_21",
-        "r3_host_ha"
-      ],
+      "pending": [],
       "skipped": []
     }
   }
