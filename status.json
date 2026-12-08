@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-09 02:57 WIB",
-  "updated_at_unix": 1796759875,
+  "updated_at_wib": "2026-12-09 03:12 WIB",
+  "updated_at_unix": 1796760777,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.39 2.36 2.28 3/1237 962081",
+      "load": "2.33 2.33 2.31 4/1242 967880",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 218392,
-          "elapsed": "2 hari 12j 39mnt",
+          "elapsed_s": 219293,
+          "elapsed": "2 hari 12j 54mnt",
           "cpu": "182",
           "bfgs": 20,
-          "scf_total": 245,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 246,
+          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796758298
+          "out_mtime": 1796760252
         }
       ]
     },
@@ -38,12 +38,25 @@
     {
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
-      "reachable": false,
-      "load": null,
-      "warn": [
-        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
-      ],
-      "running": []
+      "reachable": true,
+      "load": "22.04 20.74 13.75 32/293 1056",
+      "warn": [],
+      "running": [
+        {
+          "job": "r1_05_CCa3H4O14P2Zn2",
+          "queue": "r1",
+          "pid": "505",
+          "elapsed_s": 1016,
+          "elapsed": "16mnt",
+          "cpu": "1523",
+          "bfgs": null,
+          "scf_total": 1,
+          "last_iter": "iteration # 1 ecut= 60.00 Ry beta= 0.70",
+          "pct": 1,
+          "stale": false,
+          "out_mtime": 1796759776
+        }
+      ]
     },
     {
       "id": "serverfisika",
@@ -57,15 +70,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.59 6.56 6.21 5/436 3650561",
+      "load": "7.07 6.69 6.49 5/438 3654484",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "623380",
-          "elapsed_s": 904319,
-          "elapsed": "10 hari 11j 11mnt",
+          "elapsed_s": 905226,
+          "elapsed": "10 hari 11j 27mnt",
           "cpu": "180",
           "bfgs": 44,
           "scf_total": 605,
@@ -80,7 +93,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.55",
+      "load": "0.61",
       "warn": [],
       "running": [],
       "tasks": [
@@ -120,13 +133,30 @@
   "queues": {
     "r1": {
       "label": "Putaran 1 (r1)",
-      "total": 7,
-      "done_count": 0,
-      "running_count": 0,
-      "pending_count": 0,
-      "done": [],
-      "running": [],
-      "pending": [],
+      "total": 14,
+      "done_count": 8,
+      "running_count": 1,
+      "pending_count": 5,
+      "done": [
+        "r1_01_BaCa6O17P4",
+        "r1_07_CaO3P",
+        "r1_07_recheck",
+        "r1_10_CaFK2O4P",
+        "r1_11_C2CaLiO6P",
+        "ref_Ca_recheck",
+        "ref_O2_recheck",
+        "ref_P_recheck"
+      ],
+      "running": [
+        "r1_05_CCa3H4O14P2Zn2"
+      ],
+      "pending": [
+        "r1_02_Ca11O28P7",
+        "r1_02_Ca11O28P7_test",
+        "r1_05_CCa3H4O14P2Zn2_test",
+        "r1_13_C2CaO9P",
+        "r1_13_C2CaO9P_test"
+      ],
       "skipped": []
     },
     "r1b": {
