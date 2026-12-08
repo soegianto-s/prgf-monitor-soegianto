@@ -1,27 +1,27 @@
 {
-  "updated_at_wib": "2026-12-08 19:27 WIB",
-  "updated_at_unix": 1796732879,
+  "updated_at_wib": "2026-12-08 19:42 WIB",
+  "updated_at_unix": 1796733776,
   "machines": [
     {
       "id": "vps",
       "name": "VPS",
       "reachable": true,
-      "load": "2.27 2.30 2.28 3/1242 789277",
+      "load": "2.30 2.25 2.26 4/1237 794792",
       "warn": [],
       "running": [
         {
           "job": "ref_S",
           "queue": "ref3",
           "pid": "3744245",
-          "elapsed_s": 191395,
-          "elapsed": "2 hari 5j 9mnt",
+          "elapsed_s": 192292,
+          "elapsed": "2 hari 5j 24mnt",
           "cpu": "182",
           "bfgs": 17,
-          "scf_total": 216,
-          "last_iter": "iteration # 5 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 218,
+          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1796732182
+          "out_mtime": 1796733777
         }
       ]
     },
@@ -59,7 +59,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
+        "ssh gagal: unexpected EOF\nConnection closed by UNKNOWN port 65535"
       ],
       "running": []
     },
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.28",
+      "load": "1.31",
       "warn": [],
       "running": [],
       "tasks": [
