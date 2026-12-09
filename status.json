@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-09 21:12 WIB",
-  "updated_at_unix": 1796825577,
+  "updated_at_wib": "2026-12-09 21:27 WIB",
+  "updated_at_unix": 1796826479,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/126 268",
+      "load": "0.08 0.02 0.01 1/125 268",
       "warn": [],
       "running": []
     },
@@ -46,7 +46,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
+        "ssh gagal: unexpected EOF\nConnection closed by UNKNOWN port 65535"
       ],
       "running": []
     },
@@ -54,7 +54,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.30",
+      "load": "0.26",
       "warn": [],
       "running": [],
       "tasks": [
