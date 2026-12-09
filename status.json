@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-09 18:27 WIB",
-  "updated_at_unix": 1796815675,
+  "updated_at_wib": "2026-12-09 18:42 WIB",
+  "updated_at_unix": 1796816575,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "22.94 22.60 22.14 17/302 5689",
+      "load": "22.37 22.17 22.03 17/297 6175",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "461",
-          "elapsed_s": 7965,
-          "elapsed": "2j 12mnt",
-          "cpu": "1563",
+          "elapsed_s": 8864,
+          "elapsed": "2j 27mnt",
+          "cpu": "1565",
           "bfgs": null,
           "scf_total": 2,
           "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.08 0.02 0.01 1/123 268",
       "warn": [],
       "running": []
     },
@@ -57,15 +57,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "9.70 9.65 9.60 10/444 3916764",
+      "load": "9.88 9.73 9.61 8/445 3920697",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827305",
-          "elapsed_s": 18557,
-          "elapsed": "5j 9mnt",
+          "elapsed_s": 19456,
+          "elapsed": "5j 24mnt",
           "cpu": "103",
           "bfgs": 46,
           "scf_total": 630,
@@ -78,8 +78,8 @@
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 18556,
-          "elapsed": "5j 9mnt",
+          "elapsed_s": 19456,
+          "elapsed": "5j 24mnt",
           "cpu": "103",
           "bfgs": 46,
           "scf_total": 630,
@@ -94,7 +94,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "2.19",
+      "load": "0.93",
       "warn": [],
       "running": [],
       "tasks": [
