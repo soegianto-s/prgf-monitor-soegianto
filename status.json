@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-09 15:42 WIB",
-  "updated_at_unix": 1796805776,
+  "updated_at_wib": "2026-12-09 15:57 WIB",
+  "updated_at_unix": 1796806679,
   "machines": [
     {
       "id": "vps",
@@ -54,7 +54,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.31",
+      "load": "0.48",
       "warn": [],
       "running": [],
       "tasks": [
