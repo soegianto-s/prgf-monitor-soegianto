@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-10 12:58 WIB",
-  "updated_at_unix": 1796882280,
+  "updated_at_wib": "2026-12-10 13:12 WIB",
+  "updated_at_unix": 1796883178,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "23.83 23.37 20.70 32/312 3694",
+      "load": "20.50 21.20 21.07 32/296 4146",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "547",
-          "elapsed_s": 2332,
-          "elapsed": "38mnt",
-          "cpu": "1557",
+          "elapsed_s": 3230,
+          "elapsed": "53mnt",
+          "cpu": "1565",
           "bfgs": null,
           "scf_total": 1,
           "last_iter": "iteration # 1 ecut= 60.00 Ry beta= 0.70",
@@ -49,25 +49,52 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.08 0.02 0.01 1/126 268",
       "warn": [],
       "running": []
     },
     {
       "id": "gamma",
       "name": "Gamma",
-      "reachable": false,
-      "load": null,
-      "warn": [
-        "ssh gagal: websocket: bad handshake\nConnection closed by UNKNOWN port 65535"
-      ],
-      "running": []
+      "reachable": true,
+      "load": "8.67 9.27 9.44 10/448 19623",
+      "warn": [],
+      "running": [
+        {
+          "job": "r2_13_CCa10O27P6",
+          "queue": "r2",
+          "pid": "3827305",
+          "elapsed_s": 86064,
+          "elapsed": "23j 54mnt",
+          "cpu": "105",
+          "bfgs": 46,
+          "scf_total": 630,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 95,
+          "stale": true,
+          "out_mtime": 1796809678
+        },
+        {
+          "job": "r2_13_CCa10O27P6",
+          "queue": "r2",
+          "pid": "3827316",
+          "elapsed_s": 86064,
+          "elapsed": "23j 54mnt",
+          "cpu": "105",
+          "bfgs": 46,
+          "scf_total": 630,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 95,
+          "stale": true,
+          "out_mtime": 1796809678
+        }
+      ]
     },
     {
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.04",
+      "load": "0.34",
       "warn": [],
       "running": [],
       "tasks": [
@@ -195,19 +222,22 @@
     "r2": {
       "label": "Putaran 2 (r2)",
       "total": 30,
-      "done_count": 7,
-      "running_count": 0,
-      "pending_count": 23,
+      "done_count": 8,
+      "running_count": 1,
+      "pending_count": 21,
       "done": [
         "r2_01_Ca3O8P2",
         "r2_16_Ca2O6PTb",
         "r2_17_Ca2CeO8P",
         "r2_18_CaFMgO4P",
         "r2_19_Ca2H2O6P",
+        "r2_23_Ca4FO12P3Sr",
         "r2_24_Al2CaO6P",
         "r2_26_BCaO5P"
       ],
-      "running": [],
+      "running": [
+        "r2_13_CCa10O27P6"
+      ],
       "pending": [
         "r2_02_Ca5FO12P3",
         "r2_03_Ca14F3MnO36P9",
@@ -220,13 +250,11 @@
         "r2_10_Ca10O24P6Se",
         "r2_11_Ca5HO13P3",
         "r2_12_Ca10O25P6",
-        "r2_13_CCa10O27P6",
         "r2_14_CCa5O12P3",
         "r2_15_Ca3HfNa4O24P2S4",
         "r2_20_Ca2O5P",
         "r2_21_Ca3FNaO12P3Sm",
         "r2_22_Ca9F2NdO24P5Si",
-        "r2_23_Ca4FO12P3Sr",
         "r2_25_Ca5F4Mg5O21P5",
         "r2_27_Ca4F3Mg4O17P4",
         "r2_28_Ca18F3Nd2O48P9Si3",
