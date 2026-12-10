@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-10 15:12 WIB",
-  "updated_at_unix": 1796890379,
+  "updated_at_wib": "2026-12-10 15:27 WIB",
+  "updated_at_unix": 1796891279,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "24.76 21.94 21.69 17/298 8500",
+      "load": "25.68 23.26 22.27 17/310 9136",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "547",
-          "elapsed_s": 10429,
-          "elapsed": "2j 53mnt",
-          "cpu": "1566",
+          "elapsed_s": 11329,
+          "elapsed": "3j 8mnt",
+          "cpu": "1568",
           "bfgs": null,
           "scf_total": 3,
           "last_iter": "iteration # 3 ecut= 60.00 Ry beta= 0.70",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.16 0.03 0.01 1/124 268",
+      "load": "0.16 0.03 0.01 1/125 268",
       "warn": [],
       "running": []
     },
@@ -57,15 +57,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "9.00 9.67 9.69 9/446 52038",
+      "load": "9.84 9.86 9.82 8/445 56016",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827305",
-          "elapsed_s": 93264,
-          "elapsed": "1 hari 1j 54mnt",
+          "elapsed_s": 94164,
+          "elapsed": "1 hari 2j 9mnt",
           "cpu": "105",
           "bfgs": 46,
           "scf_total": 630,
@@ -78,8 +78,8 @@
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 93264,
-          "elapsed": "1 hari 1j 54mnt",
+          "elapsed_s": 94164,
+          "elapsed": "1 hari 2j 9mnt",
           "cpu": "105",
           "bfgs": 46,
           "scf_total": 630,
@@ -94,7 +94,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.99",
+      "load": "0.21",
       "warn": [],
       "running": [],
       "tasks": [
