@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-11 12:42 WIB",
-  "updated_at_unix": 1796967779,
+  "updated_at_wib": "2026-12-11 12:57 WIB",
+  "updated_at_unix": 1796968679,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/126 268",
+      "load": "0.08 0.02 0.01 1/123 268",
       "warn": [],
       "running": []
     },
@@ -54,7 +54,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.76",
+      "load": "0.20",
       "warn": [],
       "running": [],
       "tasks": [
