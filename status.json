@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-15 04:12 WIB",
-  "updated_at_unix": 1797282778,
+  "updated_at_wib": "2026-12-15 04:28 WIB",
+  "updated_at_unix": 1797283683,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "22.36 21.13 21.33 17/293 3269",
+      "load": "22.91 22.05 21.72 19/297 3917",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "559",
-          "elapsed_s": 4422,
-          "elapsed": "1j 13mnt",
-          "cpu": "1559",
+          "elapsed_s": 5327,
+          "elapsed": "1j 28mnt",
+          "cpu": "1565",
           "bfgs": null,
           "scf_total": 2,
           "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/123 268",
+      "load": "0.08 0.02 0.01 1/126 268",
       "warn": [],
       "running": []
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.11 6.19 6.11 7/454 1874563",
+      "load": "6.34 6.20 6.12 5/452 1880657",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 485659,
-          "elapsed": "5 hari 14j 54mnt",
+          "elapsed_s": 486563,
+          "elapsed": "5 hari 15j 9mnt",
           "cpu": "125",
           "bfgs": 53,
-          "scf_total": 730,
-          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 731,
+          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1797281611
+          "out_mtime": 1797283417
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.19",
+      "load": "0.15",
       "warn": [],
       "running": [],
       "tasks": [
