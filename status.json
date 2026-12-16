@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-16 15:13 WIB",
-  "updated_at_unix": 1797408780,
+  "updated_at_wib": "2026-12-16 15:27 WIB",
+  "updated_at_unix": 1797409678,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "23.26 22.38 22.13 17/304 6006",
+      "load": "23.16 21.89 21.84 17/302 6633",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "532",
-          "elapsed_s": 7484,
-          "elapsed": "2j 4mnt",
-          "cpu": "1565",
+          "elapsed_s": 8381,
+          "elapsed": "2j 19mnt",
+          "cpu": "1568",
           "bfgs": null,
           "scf_total": 2,
           "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.00 0.00 0.00 1/125 268",
+      "load": "0.08 0.02 0.01 1/124 268",
       "warn": [],
       "running": []
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.36 6.34 6.00 6/449 2468407",
+      "load": "5.70 5.78 5.89 5/452 2472530",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 611662,
-          "elapsed": "7 hari 1j 54mnt",
+          "elapsed_s": 612559,
+          "elapsed": "7 hari 2j 9mnt",
           "cpu": "136",
           "bfgs": 60,
-          "scf_total": 836,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 837,
+          "last_iter": "iteration # 2 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1797406846
+          "out_mtime": 1797409634
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.49",
+      "load": "0.01",
       "warn": [],
       "running": [],
       "tasks": [
