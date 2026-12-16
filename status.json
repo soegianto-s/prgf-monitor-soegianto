@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-17 04:42 WIB",
-  "updated_at_unix": 1797457377,
+  "updated_at_wib": "2026-12-17 04:57 WIB",
+  "updated_at_unix": 1797458277,
   "machines": [
     {
       "id": "vps",
@@ -44,22 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.60 5.85 5.87 5/450 2689560",
+      "load": "6.16 5.68 5.72 6/451 2693676",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 660254,
-          "elapsed": "7 hari 15j 24mnt",
+          "elapsed_s": 661152,
+          "elapsed": "7 hari 15j 39mnt",
           "cpu": "139",
           "bfgs": 62,
-          "scf_total": 877,
-          "last_iter": "iteration # 6 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 878,
+          "last_iter": "iteration # 7 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1797456442
+          "out_mtime": 1797458159
         }
       ]
     },
