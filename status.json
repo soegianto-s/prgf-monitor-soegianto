@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-17 23:13 WIB",
-  "updated_at_unix": 1797523982,
+  "updated_at_wib": "2026-12-17 23:28 WIB",
+  "updated_at_unix": 1797524880,
   "machines": [
     {
       "id": "vps",
@@ -44,15 +44,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.20 5.91 5.85 5/450 2994424",
+      "load": "5.94 5.96 5.97 5/449 2998552",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 726861,
-          "elapsed": "8 hari 9j 54mnt",
+          "elapsed_s": 727756,
+          "elapsed": "8 hari 10j 9mnt",
           "cpu": "142",
           "bfgs": 66,
           "scf_total": 929,
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.43",
+      "load": "0.49",
       "warn": [],
       "running": [],
       "tasks": [
