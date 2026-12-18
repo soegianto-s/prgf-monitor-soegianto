@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-18 23:58 WIB",
-  "updated_at_unix": 1797613085,
+  "updated_at_wib": "2026-12-19 00:12 WIB",
+  "updated_at_unix": 1797613979,
   "machines": [
     {
       "id": "vps",
@@ -28,7 +28,7 @@
       "reachable": false,
       "load": null,
       "warn": [
-        "scp collect.sh timeout 60 dtk (serverfisika menggantung)"
+        "scp collect.sh gagal: Connection closed by UNKNOWN port 65535\nscp: Connection closed"
       ],
       "running": []
     },
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.16 0.03 0.01 1/126 268",
+      "load": "0.08 0.02 0.01 1/124 268",
       "warn": [],
       "running": []
     },
@@ -44,22 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.58 5.76 5.76 2/452 3404821",
+      "load": "4.41 5.65 5.79 2/451 3408834",
       "warn": [],
       "running": [
         {
           "job": "r2_13_CCa10O27P6",
           "queue": "r2",
           "pid": "3827316",
-          "elapsed_s": 816023,
-          "elapsed": "9 hari 10j 40mnt",
+          "elapsed_s": 816862,
+          "elapsed": "9 hari 10j 54mnt",
           "cpu": "146",
           "bfgs": 70,
-          "scf_total": 990,
-          "last_iter": "iteration # 16 ecut= 80.00 Ry beta= 0.70",
+          "scf_total": 991,
+          "last_iter": "iteration # 17 ecut= 80.00 Ry beta= 0.70",
           "pct": 95,
           "stale": false,
-          "out_mtime": 1797612438
+          "out_mtime": 1797613269
         }
       ]
     },
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "14.56",
+      "load": "0.89",
       "warn": [],
       "running": [],
       "tasks": [
