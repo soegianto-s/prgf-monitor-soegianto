@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-20 02:13 WIB",
-  "updated_at_unix": 1797707585,
+  "updated_at_wib": "2026-12-20 02:27 WIB",
+  "updated_at_unix": 1797708478,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.00 0.00 0.00 1/123 268",
+      "load": "0.16 0.03 0.01 1/125 268",
       "warn": [],
       "running": []
     },
@@ -44,22 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.25 5.99 5.86 5/442 3841118",
+      "load": "5.58 5.60 5.73 6/441 3845176",
       "warn": [],
       "running": [
         {
-          "job": "r2_06_Ca10ClFO24P6",
+          "job": "r2_08_Ca5ClO12P3",
           "queue": "r2",
-          "pid": "3834077",
-          "elapsed_s": 1496,
-          "elapsed": "24mnt",
-          "cpu": "175",
+          "pid": "3843174",
+          "elapsed_s": 428,
+          "elapsed": "7mnt",
+          "cpu": "168",
           "bfgs": null,
-          "scf_total": 1,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
-          "pct": 1,
+          "scf_total": 0,
+          "last_iter": "",
+          "pct": 0,
           "stale": false,
-          "out_mtime": 1797706635
+          "out_mtime": 1797708131
         }
       ]
     },
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.30",
+      "load": "1.83",
       "warn": [],
       "running": [],
       "tasks": [
@@ -178,15 +178,15 @@
         "r2_26_BCaO5P"
       ],
       "running": [
-        "r2_06_Ca10ClFO24P6"
+        "r2_08_Ca5ClO12P3"
       ],
       "pending": [
         "r2_02_Ca5FO12P3",
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
         "r2_05_Ca5O12P3",
+        "r2_06_Ca10ClFO24P6",
         "r2_07_Ca10O24P6S",
-        "r2_08_Ca5ClO12P3",
         "r2_09_Ca5O13P3",
         "r2_10_Ca10O24P6Se",
         "r2_11_Ca5HO13P3",
