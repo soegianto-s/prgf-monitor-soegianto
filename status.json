@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-20 15:13 WIB",
-  "updated_at_unix": 1797754381,
+  "updated_at_wib": "2026-12-20 15:28 WIB",
+  "updated_at_unix": 1797755281,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/125 268",
+      "load": "0.00 0.00 0.00 1/123 268",
       "warn": [],
       "running": []
     },
@@ -44,22 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "4.36 5.02 5.51 6/442 4058677",
+      "load": "6.47 5.98 5.76 2/441 4062889",
       "warn": [],
       "running": [
         {
           "job": "r2_06_Ca10ClFO24P6",
           "queue": "r2",
           "pid": "4058017",
-          "elapsed_s": 98,
-          "elapsed": "1mnt",
-          "cpu": "137",
+          "elapsed_s": 997,
+          "elapsed": "16mnt",
+          "cpu": "174",
           "bfgs": null,
-          "scf_total": 0,
-          "last_iter": "",
-          "pct": 0,
+          "scf_total": 1,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 1,
           "stale": false,
-          "out_mtime": 1797754362
+          "out_mtime": 1797754832
         }
       ]
     },
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.61",
+      "load": "0.12",
       "warn": [],
       "running": [],
       "tasks": [
