@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-21 20:43 WIB",
-  "updated_at_unix": 1797860581,
+  "updated_at_wib": "2026-12-21 20:58 WIB",
+  "updated_at_unix": 1797861487,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "20.52 20.25 21.15 32/300 3386",
+      "load": "23.30 22.33 21.69 18/290 4055",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "526",
-          "elapsed_s": 4420,
-          "elapsed": "1j 13mnt",
-          "cpu": "1557",
+          "elapsed_s": 5326,
+          "elapsed": "1j 28mnt",
+          "cpu": "1563",
           "bfgs": null,
           "scf_total": 2,
           "last_iter": "iteration # 2 ecut= 60.00 Ry beta= 0.70",
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.94 5.76 5.83 5/442 358269",
+      "load": "4.21 5.19 5.57 2/442 362586",
       "warn": [],
       "running": [
         {
-          "job": "r2_04_Ca18Eu2O48P12S3",
+          "job": "r2_28_Ca18F3Nd2O48P9Si3",
           "queue": "r2",
-          "pid": "343398",
-          "elapsed_s": 3205,
-          "elapsed": "53mnt",
-          "cpu": "175",
+          "pid": "362219",
+          "elapsed_s": 33,
+          "elapsed": "0mnt",
+          "cpu": "148",
           "bfgs": null,
-          "scf_total": 1,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
-          "pct": 1,
+          "scf_total": 0,
+          "last_iter": "",
+          "pct": 0,
           "stale": false,
-          "out_mtime": 1797858425
+          "out_mtime": 1797861538
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.31",
+      "load": "0.10",
       "warn": [],
       "running": [],
       "tasks": [
@@ -223,11 +223,12 @@
         "r2_26_BCaO5P"
       ],
       "running": [
-        "r2_04_Ca18Eu2O48P12S3"
+        "r2_28_Ca18F3Nd2O48P9Si3"
       ],
       "pending": [
         "r2_02_Ca5FO12P3",
         "r2_03_Ca14F3MnO36P9",
+        "r2_04_Ca18Eu2O48P12S3",
         "r2_05_Ca5O12P3",
         "r2_06_Ca10ClFO24P6",
         "r2_07_Ca10O24P6S",
@@ -243,7 +244,6 @@
         "r2_22_Ca9F2NdO24P5Si",
         "r2_25_Ca5F4Mg5O21P5",
         "r2_27_Ca4F3Mg4O17P4",
-        "r2_28_Ca18F3Nd2O48P9Si3",
         "r2_29_Ca9InO28P7",
         "r2_30_Ca10CsO28P7"
       ],
