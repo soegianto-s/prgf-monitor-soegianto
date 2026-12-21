@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-22 01:58 WIB",
-  "updated_at_unix": 1797879485,
+  "updated_at_wib": "2026-12-22 02:12 WIB",
+  "updated_at_unix": 1797880378,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.08 0.02 0.01 1/125 268",
       "warn": [],
       "running": []
     },
@@ -44,22 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.78 5.79 5.89 2/442 446496",
+      "load": "5.53 5.45 5.71 5/444 450535",
       "warn": [],
       "running": [
         {
-          "job": "r2_04_Ca18Eu2O48P12S3",
+          "job": "r2_28_Ca18F3Nd2O48P9Si3",
           "queue": "r2",
-          "pid": "430270",
-          "elapsed_s": 3485,
-          "elapsed": "58mnt",
-          "cpu": "174",
+          "pid": "449119",
+          "elapsed_s": 259,
+          "elapsed": "4mnt",
+          "cpu": "153",
           "bfgs": null,
-          "scf_total": 1,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
-          "pct": 1,
+          "scf_total": 0,
+          "last_iter": "",
+          "pct": 0,
           "stale": false,
-          "out_mtime": 1797877034
+          "out_mtime": 1797880199
         }
       ]
     },
@@ -67,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.46",
+      "load": "1.15",
       "warn": [],
       "running": [],
       "tasks": [
@@ -178,11 +178,12 @@
         "r2_26_BCaO5P"
       ],
       "running": [
-        "r2_04_Ca18Eu2O48P12S3"
+        "r2_28_Ca18F3Nd2O48P9Si3"
       ],
       "pending": [
         "r2_02_Ca5FO12P3",
         "r2_03_Ca14F3MnO36P9",
+        "r2_04_Ca18Eu2O48P12S3",
         "r2_05_Ca5O12P3",
         "r2_06_Ca10ClFO24P6",
         "r2_07_Ca10O24P6S",
@@ -198,7 +199,6 @@
         "r2_22_Ca9F2NdO24P5Si",
         "r2_25_Ca5F4Mg5O21P5",
         "r2_27_Ca4F3Mg4O17P4",
-        "r2_28_Ca18F3Nd2O48P9Si3",
         "r2_29_Ca9InO28P7",
         "r2_30_Ca10CsO28P7"
       ],
