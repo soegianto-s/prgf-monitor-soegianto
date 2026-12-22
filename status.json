@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-22 20:57 WIB",
-  "updated_at_unix": 1797947879,
+  "updated_at_wib": "2026-12-22 21:12 WIB",
+  "updated_at_unix": 1797948777,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.00 0.00 0.00 1/125 268",
       "warn": [],
       "running": []
     },
@@ -44,22 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.74 5.82 5.73 2/442 772110",
+      "load": "5.39 5.79 5.81 5/444 776202",
       "warn": [],
       "running": [
         {
           "job": "r2_04_Ca18Eu2O48P12S3",
           "queue": "r2",
           "pid": "769234",
-          "elapsed_s": 604,
-          "elapsed": "10mnt",
-          "cpu": "170",
+          "elapsed_s": 1502,
+          "elapsed": "25mnt",
+          "cpu": "171",
           "bfgs": null,
-          "scf_total": 0,
-          "last_iter": "",
-          "pct": 0,
+          "scf_total": 1,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 1,
           "stale": false,
-          "out_mtime": 1797947354
+          "out_mtime": 1797948278
         }
       ]
     },
