@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-22 14:58 WIB",
-  "updated_at_unix": 1797926281,
+  "updated_at_wib": "2026-12-22 15:12 WIB",
+  "updated_at_unix": 1797927178,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "24.45 23.49 18.28 32/295 1461",
+      "load": "25.51 23.73 21.29 17/303 2166",
       "warn": [],
       "running": [
         {
           "job": "r1_05_CCa3H4O14P2Zn2",
           "queue": "r1",
           "pid": "486",
-          "elapsed_s": 1529,
-          "elapsed": "25mnt",
-          "cpu": "1540",
+          "elapsed_s": 2429,
+          "elapsed": "40mnt",
+          "cpu": "1556",
           "bfgs": null,
           "scf_total": 1,
           "last_iter": "iteration # 1 ecut= 60.00 Ry beta= 0.70",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.16 0.03 0.01 1/126 268",
       "warn": [],
       "running": []
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "6.46 5.76 5.23 6/444 668855",
+      "load": "5.80 6.09 5.81 6/445 673030",
       "warn": [],
       "running": [
         {
-          "job": "r2_06_Ca10ClFO24P6",
+          "job": "r2_08_Ca5ClO12P3",
           "queue": "r2",
-          "pid": "663390",
-          "elapsed_s": 1160,
-          "elapsed": "19mnt",
-          "cpu": "170",
+          "pid": "672432",
+          "elapsed_s": 87,
+          "elapsed": "1mnt",
+          "cpu": "152",
           "bfgs": null,
-          "scf_total": 1,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
-          "pct": 1,
+          "scf_total": 0,
+          "last_iter": "",
+          "pct": 0,
           "stale": false,
-          "out_mtime": 1797925758
+          "out_mtime": 1797927177
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.17",
+      "load": "1.88",
       "warn": [],
       "running": [],
       "tasks": [
@@ -223,15 +223,15 @@
         "r2_26_BCaO5P"
       ],
       "running": [
-        "r2_06_Ca10ClFO24P6"
+        "r2_08_Ca5ClO12P3"
       ],
       "pending": [
         "r2_02_Ca5FO12P3",
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
         "r2_05_Ca5O12P3",
+        "r2_06_Ca10ClFO24P6",
         "r2_07_Ca10O24P6S",
-        "r2_08_Ca5ClO12P3",
         "r2_09_Ca5O13P3",
         "r2_10_Ca10O24P6Se",
         "r2_11_Ca5HO13P3",
