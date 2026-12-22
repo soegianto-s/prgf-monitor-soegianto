@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-22 19:42 WIB",
-  "updated_at_unix": 1797943377,
+  "updated_at_wib": "2026-12-22 19:57 WIB",
+  "updated_at_unix": 1797944279,
   "machines": [
     {
       "id": "vps",
@@ -36,7 +36,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.00 0.00 0.00 1/126 268",
+      "load": "0.00 0.00 0.00 1/124 268",
       "warn": [],
       "running": []
     },
@@ -44,36 +44,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "7.88 5.29 4.54 2/463 750934",
+      "load": "5.62 5.65 5.23 5/444 755312",
       "warn": [],
       "running": [
-        {
-          "job": "r2_06_Ca10ClFO24P6",
-          "queue": "r2",
-          "pid": "749257",
-          "elapsed_s": 259,
-          "elapsed": "4mnt",
-          "cpu": "92.7",
-          "bfgs": null,
-          "scf_total": 0,
-          "last_iter": "",
-          "pct": 0,
-          "stale": false,
-          "out_mtime": 1797943202
-        },
         {
           "job": "r2_08_Ca5ClO12P3",
           "queue": "r2",
           "pid": "750036",
-          "elapsed_s": 119,
-          "elapsed": "1mnt",
-          "cpu": "76.4",
+          "elapsed_s": 1014,
+          "elapsed": "16mnt",
+          "cpu": "163",
           "bfgs": null,
-          "scf_total": 0,
-          "last_iter": "",
-          "pct": 0,
+          "scf_total": 1,
+          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
+          "pct": 1,
           "stale": false,
-          "out_mtime": 1797943342
+          "out_mtime": 1797944297
         }
       ]
     },
@@ -81,7 +67,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.24",
+      "load": "0.46",
       "warn": [],
       "running": [],
       "tasks": [
@@ -178,8 +164,8 @@
       "label": "Putaran 2 (r2)",
       "total": 30,
       "done_count": 9,
-      "running_count": 2,
-      "pending_count": 19,
+      "running_count": 1,
+      "pending_count": 20,
       "done": [
         "r2_01_Ca3O8P2",
         "r2_13_CCa10O27P6",
@@ -192,7 +178,6 @@
         "r2_26_BCaO5P"
       ],
       "running": [
-        "r2_06_Ca10ClFO24P6",
         "r2_08_Ca5ClO12P3"
       ],
       "pending": [
@@ -200,6 +185,7 @@
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
         "r2_05_Ca5O12P3",
+        "r2_06_Ca10ClFO24P6",
         "r2_07_Ca10O24P6S",
         "r2_09_Ca5O13P3",
         "r2_10_Ca10O24P6Se",
