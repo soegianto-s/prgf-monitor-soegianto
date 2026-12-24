@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-25 03:42 WIB",
-  "updated_at_unix": 1798144978,
+  "updated_at_wib": "2026-12-25 03:57 WIB",
+  "updated_at_unix": 1798145878,
   "machines": [
     {
       "id": "vps",
@@ -26,7 +26,7 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/340 819",
+      "load": "0.00 0.00 0.00 1/343 818",
       "warn": [],
       "running": []
     },
@@ -34,7 +34,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/124 268",
+      "load": "0.16 0.03 0.01 1/124 268",
       "warn": [],
       "running": []
     },
@@ -42,16 +42,16 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.65 5.83 5.88 2/438 1701102",
+      "load": "6.40 6.02 5.92 5/436 1705183",
       "warn": [],
       "running": [
         {
           "job": "r2_08_Ca5ClO12P3",
           "queue": "r2",
           "pid": "1693063",
-          "elapsed_s": 1596,
-          "elapsed": "26mnt",
-          "cpu": "171",
+          "elapsed_s": 2498,
+          "elapsed": "41mnt",
+          "cpu": "174",
           "bfgs": null,
           "scf_total": 1,
           "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
@@ -65,7 +65,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.53",
+      "load": "0.43",
       "warn": [],
       "running": [],
       "tasks": [
