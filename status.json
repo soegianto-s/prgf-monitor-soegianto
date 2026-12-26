@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-26 22:13 WIB",
-  "updated_at_unix": 1798297993,
+  "updated_at_wib": "2026-12-26 22:27 WIB",
+  "updated_at_unix": 1798298879,
   "machines": [
     {
       "id": "vps",
@@ -26,16 +26,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "8.12 7.71 7.45 9/286 24108",
+      "load": "8.02 7.92 7.71 10/278 24610",
       "warn": [],
       "running": [
         {
           "job": "nov3_01_Ca3Mg2O12P2Si",
           "queue": null,
           "pid": "676",
-          "elapsed_s": 40526,
-          "elapsed": "11j 15mnt",
-          "cpu": "710",
+          "elapsed_s": 41413,
+          "elapsed": "11j 30mnt",
+          "cpu": "712",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.16 0.03 0.01 1/125 268",
+      "load": "0.00 0.00 0.00 1/125 268",
       "warn": [],
       "running": []
     },
@@ -57,22 +57,22 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.56 5.90 5.89 5/435 2439542",
+      "load": "6.06 5.78 5.77 5/437 2443583",
       "warn": [],
       "running": [
         {
-          "job": "r2_06_Ca10ClFO24P6",
+          "job": "r2_08_Ca5ClO12P3",
           "queue": "r2",
-          "pid": "2431676",
-          "elapsed_s": 1702,
-          "elapsed": "28mnt",
-          "cpu": "177",
+          "pid": "2440315",
+          "elapsed_s": 700,
+          "elapsed": "11mnt",
+          "cpu": "173",
           "bfgs": null,
-          "scf_total": 1,
-          "last_iter": "iteration # 1 ecut= 80.00 Ry beta= 0.70",
-          "pct": 1,
+          "scf_total": 0,
+          "last_iter": "",
+          "pct": 0,
           "stale": false,
-          "out_mtime": 1798296820
+          "out_mtime": 1798298260
         }
       ]
     },
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.55",
+      "load": "0.51",
       "warn": [],
       "running": [],
       "tasks": [
@@ -222,15 +222,15 @@
         "r2_26_BCaO5P"
       ],
       "running": [
-        "r2_06_Ca10ClFO24P6"
+        "r2_08_Ca5ClO12P3"
       ],
       "pending": [
         "r2_02_Ca5FO12P3",
         "r2_03_Ca14F3MnO36P9",
         "r2_04_Ca18Eu2O48P12S3",
         "r2_05_Ca5O12P3",
+        "r2_06_Ca10ClFO24P6",
         "r2_07_Ca10O24P6S",
-        "r2_08_Ca5ClO12P3",
         "r2_09_Ca5O13P3",
         "r2_10_Ca10O24P6Se",
         "r2_11_Ca5HO13P3",
