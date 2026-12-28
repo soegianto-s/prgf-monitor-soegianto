@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-28 09:42 WIB",
-  "updated_at_unix": 1798425778,
+  "updated_at_wib": "2026-12-28 09:58 WIB",
+  "updated_at_unix": 1798426680,
   "machines": [
     {
       "id": "vps",
@@ -16,16 +16,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "2.87 3.02 2.89",
+      "load": "2.62 2.66 2.70",
       "warn": [],
       "running": [
         {
           "job": "ref_larnite_betaCa2SiO4",
           "queue": null,
           "pid": "50945",
-          "elapsed_s": 50708,
-          "elapsed": "14j 5mnt",
-          "cpu": "98.6",
+          "elapsed_s": 51608,
+          "elapsed": "14j 20mnt",
+          "cpu": "195.6",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -49,15 +49,15 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "7.69 7.62 7.57 9/137 29288",
+      "load": "7.98 7.57 7.57 8/137 29584",
       "warn": [],
       "running": [
         {
           "job": "ref_Mg2P2O7",
           "queue": null,
           "pid": "20631",
-          "elapsed_s": 26816,
-          "elapsed": "7j 26mnt",
+          "elapsed_s": 27716,
+          "elapsed": "7j 41mnt",
           "cpu": "740",
           "bfgs": null,
           "scf_total": 0,
@@ -72,15 +72,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.95 6.13 5.87 2/441 3063832",
+      "load": "4.78 5.35 5.65 7/456 3068020",
       "warn": [],
       "running": [
         {
           "job": "candB_Ca10MgP6SiO28_SiP2",
           "queue": null,
           "pid": "2924735",
-          "elapsed_s": 28680,
-          "elapsed": "7j 58mnt",
+          "elapsed_s": 29579,
+          "elapsed": "8j 12mnt",
           "cpu": "166",
           "bfgs": null,
           "scf_total": 0,
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.19",
+      "load": "0.10",
       "warn": [],
       "running": [],
       "tasks": [
