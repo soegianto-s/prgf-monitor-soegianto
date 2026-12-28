@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-28 16:58 WIB",
-  "updated_at_unix": 1798451884,
+  "updated_at_wib": "2026-12-28 17:12 WIB",
+  "updated_at_unix": 1798452777,
   "machines": [
     {
       "id": "vps",
@@ -16,16 +16,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "2.49 2.54 2.52",
+      "load": "1.63 2.20 2.37",
       "warn": [],
       "running": [
         {
           "job": "ref_larnite_betaCa2SiO4",
           "queue": null,
           "pid": "50945",
-          "elapsed_s": 76811,
-          "elapsed": "21j 20mnt",
-          "cpu": "102.9",
+          "elapsed_s": 77702,
+          "elapsed": "21j 35mnt",
+          "cpu": "100.0",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -49,15 +49,15 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "6.57 7.33 7.54 2/137 5208",
+      "load": "7.55 7.46 7.53 9/137 5484",
       "warn": [],
       "running": [
         {
           "job": "ref_Mg2P2O7",
           "queue": null,
           "pid": "20631",
-          "elapsed_s": 52916,
-          "elapsed": "14j 41mnt",
+          "elapsed_s": 53806,
+          "elapsed": "14j 56mnt",
           "cpu": "734",
           "bfgs": null,
           "scf_total": 0,
@@ -72,15 +72,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.99 5.60 5.52 6/438 3189674",
+      "load": "5.93 5.56 5.42 6/438 3193741",
       "warn": [],
       "running": [
         {
           "job": "candB_Ca10MgP6SiO28_SiP2",
           "queue": null,
           "pid": "2924735",
-          "elapsed_s": 54780,
-          "elapsed": "15j 13mnt",
+          "elapsed_s": 55672,
+          "elapsed": "15j 27mnt",
           "cpu": "166",
           "bfgs": null,
           "scf_total": 0,
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "1.16",
+      "load": "1.88",
       "warn": [],
       "running": [],
       "tasks": [
