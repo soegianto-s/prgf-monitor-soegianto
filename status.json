@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-28 07:28 WIB",
-  "updated_at_unix": 1798417692,
+  "updated_at_wib": "2026-12-28 07:43 WIB",
+  "updated_at_unix": 1798418582,
   "machines": [
     {
       "id": "vps",
@@ -16,16 +16,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "3.19 2.99 2.67",
+      "load": "2.32 2.50 2.62",
       "warn": [],
       "running": [
         {
           "job": "ref_larnite_betaCa2SiO4",
           "queue": null,
           "pid": "50945",
-          "elapsed_s": 42617,
-          "elapsed": "11j 50mnt",
-          "cpu": "199.4",
+          "elapsed_s": 43508,
+          "elapsed": "12j 5mnt",
+          "cpu": "128.5",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -49,15 +49,15 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "8.09 7.64 7.60 9/137 26640",
+      "load": "6.42 7.33 7.49 5/137 26916",
       "warn": [],
       "running": [
         {
           "job": "ref_Mg2P2O7",
           "queue": null,
           "pid": "20631",
-          "elapsed_s": 18721,
-          "elapsed": "5j 12mnt",
+          "elapsed_s": 19612,
+          "elapsed": "5j 26mnt",
           "cpu": "740",
           "bfgs": null,
           "scf_total": 0,
@@ -72,15 +72,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "4.09 5.09 5.34 2/440 3023486",
+      "load": "5.51 5.41 5.35 5/441 3027906",
       "warn": [],
       "running": [
         {
           "job": "candB_Ca10MgP6SiO28_SiP2",
           "queue": null,
           "pid": "2924735",
-          "elapsed_s": 20584,
-          "elapsed": "5j 43mnt",
+          "elapsed_s": 21476,
+          "elapsed": "5j 57mnt",
           "cpu": "166",
           "bfgs": null,
           "scf_total": 0,
@@ -95,7 +95,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.16",
+      "load": "0.00",
       "warn": [],
       "running": [],
       "tasks": [
