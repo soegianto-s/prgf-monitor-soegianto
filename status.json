@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-29 15:28 WIB",
-  "updated_at_unix": 1798532880,
+  "updated_at_wib": "2026-12-29 15:42 WIB",
+  "updated_at_unix": 1798533777,
   "machines": [
     {
       "id": "vps",
@@ -16,16 +16,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "2.45 2.48 2.48",
+      "load": "2.66 2.59 2.51",
       "warn": [],
       "running": [
         {
           "job": "ref_larnite_betaCa2SiO4",
           "queue": null,
           "pid": "50945",
-          "elapsed_s": 157808,
-          "elapsed": "1 hari 19j 50mnt",
-          "cpu": "204.1",
+          "elapsed_s": 158704,
+          "elapsed": "1 hari 20j 5mnt",
+          "cpu": "197.0",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -49,7 +49,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/126 268",
+      "load": "0.10 0.03 0.01 1/127 268",
       "warn": [],
       "running": []
     },
@@ -57,15 +57,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.51 5.52 5.56 2/504 3627918",
+      "load": "5.41 5.51 5.53 5/506 3633369",
       "warn": [],
       "running": [
         {
           "job": "candB_Ca10MgP6SiO28_SiP2",
           "queue": null,
           "pid": "2924735",
-          "elapsed_s": 135785,
-          "elapsed": "1 hari 13j 43mnt",
+          "elapsed_s": 136674,
+          "elapsed": "1 hari 13j 57mnt",
           "cpu": "167",
           "bfgs": null,
           "scf_total": 0,
@@ -80,7 +80,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.27",
+      "load": "0.28",
       "warn": [],
       "running": [],
       "tasks": [
