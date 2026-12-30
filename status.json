@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-30 23:12 WIB",
-  "updated_at_unix": 1798647177,
+  "updated_at_wib": "2026-12-30 23:28 WIB",
+  "updated_at_unix": 1798648080,
   "machines": [
     {
       "id": "vps",
@@ -16,16 +16,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "2.75 2.75 2.67",
+      "load": "2.83 2.64 2.63",
       "warn": [],
       "running": [
         {
           "job": "ref_CaMgP4O12",
           "queue": null,
           "pid": "89401",
-          "elapsed_s": 107303,
-          "elapsed": "1 hari 5j 48mnt",
-          "cpu": "199.7",
+          "elapsed_s": 108208,
+          "elapsed": "1 hari 6j 3mnt",
+          "cpu": "203.8",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -39,15 +39,15 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "7.54 7.49 7.44 9/281 10141",
+      "load": "7.64 7.50 7.51 9/290 10793",
       "warn": [],
       "running": [
         {
           "job": "candA_Ca10MgP6SiO28_SiP1",
           "queue": null,
           "pid": "470",
-          "elapsed_s": 18073,
-          "elapsed": "5j 1mnt",
+          "elapsed_s": 18982,
+          "elapsed": "5j 16mnt",
           "cpu": "739",
           "bfgs": null,
           "scf_total": 0,
@@ -62,7 +62,7 @@
       "id": "serverfisika",
       "name": "serverfisika",
       "reachable": true,
-      "load": "0.08 0.02 0.01 1/126 268",
+      "load": "0.16 0.03 0.01 1/124 268",
       "warn": [],
       "running": []
     },
@@ -70,15 +70,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.59 5.19 5.31 5/447 21747",
+      "load": "5.85 5.74 5.54 5/445 26280",
       "warn": [],
       "running": [
         {
           "job": "candB_Ca10MgP6SiO28_SiP2",
           "queue": null,
           "pid": "2924735",
-          "elapsed_s": 250082,
-          "elapsed": "2 hari 21j 28mnt",
+          "elapsed_s": 250994,
+          "elapsed": "2 hari 21j 43mnt",
           "cpu": "167",
           "bfgs": null,
           "scf_total": 0,
@@ -93,7 +93,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.44",
+      "load": "0.40",
       "warn": [],
       "running": [],
       "tasks": [
