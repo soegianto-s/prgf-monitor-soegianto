@@ -1,6 +1,6 @@
 {
-  "updated_at_wib": "2026-12-31 19:13 WIB",
-  "updated_at_unix": 1798719213,
+  "updated_at_wib": "2026-12-31 20:13 WIB",
+  "updated_at_unix": 1798722812,
   "machines": [
     {
       "id": "vps",
@@ -16,16 +16,16 @@
       "id": "mac",
       "name": "Mac Mini M1",
       "reachable": true,
-      "load": "3.02 2.98 2.92",
+      "load": "3.20 3.72 3.50",
       "warn": [],
       "running": [
         {
           "job": "ref_CaMgP4O12",
           "queue": null,
           "pid": "89401",
-          "elapsed_s": 179339,
-          "elapsed": "2 hari 1j 48mnt",
-          "cpu": "192.2",
+          "elapsed_s": 182938,
+          "elapsed": "2 hari 2j 48mnt",
+          "cpu": "82.8",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -39,16 +39,16 @@
       "id": "soegi-lab",
       "name": "SOEGI-LAB",
       "reachable": true,
-      "load": "7.23 6.71 6.83 9/294 40528",
+      "load": "7.97 7.45 7.53 11/296 41024",
       "warn": [],
       "running": [
         {
           "job": "candA_Ca10MgP6SiO28_SiP1",
           "queue": null,
           "pid": "470",
-          "elapsed_s": 90108,
-          "elapsed": "1 hari 1j 1mnt",
-          "cpu": "722",
+          "elapsed_s": 93707,
+          "elapsed": "1 hari 2j 1mnt",
+          "cpu": "723",
           "bfgs": null,
           "scf_total": 0,
           "last_iter": "",
@@ -70,15 +70,15 @@
       "id": "gamma",
       "name": "Gamma",
       "reachable": true,
-      "load": "5.84 5.60 5.55 5/450 371939",
+      "load": "6.06 5.57 5.41 1/451 388135",
       "warn": [],
       "running": [
         {
           "job": "candB_Ca10MgP6SiO28_SiP2",
           "queue": null,
           "pid": "2924735",
-          "elapsed_s": 322118,
-          "elapsed": "3 hari 17j 28mnt",
+          "elapsed_s": 325717,
+          "elapsed": "3 hari 18j 28mnt",
           "cpu": "167",
           "bfgs": null,
           "scf_total": 0,
@@ -93,7 +93,7 @@
       "id": "muse",
       "name": "Muse (VM)",
       "reachable": true,
-      "load": "0.26",
+      "load": "0.07",
       "warn": [],
       "running": [],
       "tasks": [
